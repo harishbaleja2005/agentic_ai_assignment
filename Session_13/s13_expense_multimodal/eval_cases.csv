@@ -1,0 +1,11 @@
+case_id,input_type,input_value,expected_total_inr
+TC01,image,bill_01.jpg,1125.0
+TC02,image,bill_02.jpg,650.0
+TC03,image,bill_03.jpg,590.0
+TC04,audio,voice_01.wav,120.0
+TC05,audio,voice_02.wav,450.0
+TC06,audio,voice_03.wav,280.0
+TC07,text,spent 120 rupees on auto yesterday,120.0
+TC08,text,Paid 340 rupees at Apna Kirana for milk and groceries,340.0
+TC09,text,Spent 799 rupees for broadband wifi bill recharge,799.0
+TC10,text,Lunch thali at Gordhan Thal cost 420 rupees,420.0
