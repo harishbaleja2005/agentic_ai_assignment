@@ -1,0 +1,3 @@
+# Diamond Market Summary: Fair Cut
+
+An evaluation of 64 sampled diamonds within the Fair cut category demonstrates a strong upward pricing progression across weight tiers. For smaller stones priced within the under 0.5 carat segment, the mean price stands at $809.25. Moving into the core 0.5 to 1 carat range, the mean price rises substantially to $2430.82, reflecting heightened consumer demand for mid-sized gems. In the premium over 1 carat tier, the mean price reaches $7076.13, underscoring the steep valuation premium associated with larger carat weights. Overall, the Pearson correlation between diamond price and carat weight is 0.885, confirming a powerful positive linear relationship across the 64 analyzed records.
