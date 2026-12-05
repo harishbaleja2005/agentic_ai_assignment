@@ -1,0 +1,100 @@
+{
+  "transport": "stdio",
+  "tools": [
+    {
+      "name": "species_stats",
+      "description": "Return mean bill length (mm) and body mass (g) for a penguin species.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "species": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "species"
+        ]
+      }
+    },
+    {
+      "name": "island_count",
+      "description": "Return the count of non-null penguin observations on a given island.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "island": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "island"
+        ]
+      }
+    }
+  ],
+  "resources": [
+    {
+      "uri": "penguins://summary",
+      "name": "penguins_summary",
+      "description": "Summary statistics of the cleaned Palmer Penguins dataset.",
+      "mimeType": "application/json"
+    }
+  ],
+  "prompts": [
+    {
+      "name": "compare_species",
+      "description": "Generate a comparison prompt for two penguin species.",
+      "arguments": [
+        {
+          "name": "species_a",
+          "required": false
+        },
+        {
+          "name": "species_b",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "resource_penguins_summary": {
+    "contents": [
+      {
+        "uri": "penguins://summary",
+        "mimeType": "application/json",
+        "text": "{\n  \"dataset\": \"seaborn.penguins (dropna)\",\n  \"total_rows\": 333,\n  \"species_counts\": {\n    \"Adelie\": 146,\n    \"Gentoo\": 119,\n    \"Chinstrap\": 68\n  },\n  \"island_counts\": {\n    \"Biscoe\": 163,\n    \"Dream\": 123,\n    \"Torgersen\": 47\n  },\n  \"overall_mean_bill_length_mm\": 43.99,\n  \"overall_mean_body_mass_g\": 4207.06\n}"
+      }
+    ]
+  },
+  "tool_call_Adelie": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"species\": \"Adelie\", \"count\": 146, \"mean_bill_length_mm\": 38.82, \"mean_body_mass_g\": 3706.16}"
+      }
+    ],
+    "structuredContent": {
+      "species": "Adelie",
+      "count": 146,
+      "mean_bill_length_mm": 38.82,
+      "mean_body_mass_g": 3706.16
+    },
+    "isError": false
+  },
+  "tool_call_Biscoe": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"island\": \"Biscoe\", \"count\": 163, \"species_breakdown\": {\"Gentoo\": 119, \"Adelie\": 44}}"
+      }
+    ],
+    "structuredContent": {
+      "island": "Biscoe",
+      "count": 163,
+      "species_breakdown": {
+        "Gentoo": 119,
+        "Adelie": 44
+      }
+    },
+    "isError": false
+  }
+}
