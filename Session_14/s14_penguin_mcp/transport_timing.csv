@@ -1,0 +1,4 @@
+transport,calls,total_seconds,avg_ms
+plain_python_call,20,0.012628,0.6314
+mcp_stdio,20,0.018929,0.9464
+mcp_http_localhost_8000,20,0.047554,2.3777
