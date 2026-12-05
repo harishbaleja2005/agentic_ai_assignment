@@ -1,0 +1,7 @@
+FLIGHTS MCP SERVER TOOL CHECK (1955 & 1960)
+========================================================
+total_passengers(1955)   -> {"year": 1955, "found": true, "total_passengers": 3408}
+total_passengers(1960)   -> {"year": 1960, "found": true, "total_passengers": 5714}
+busiest_month(1955)      -> {"year": 1955, "found": true, "busiest_month": "Jul", "passengers": 364}
+busiest_month(1960)      -> {"year": 1960, "found": true, "busiest_month": "Jul", "passengers": 622}
+growth_pct(1955, 1960)   -> {"year_a": 1955, "year_b": 1960, "found": true, "total_a": 3408, "total_b": 5714, "growth_pct": 67.7}
