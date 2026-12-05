@@ -1,0 +1,19 @@
+{
+  "runs": [
+    {
+      "user_input": "Prepare a Friday parent-call list for batch A",
+      "target_batch": "A",
+      "flagged_student_ids": [
+        "STU-002",
+        "STU-003",
+        "STU-005",
+        "STU-009",
+        "STU-014",
+        "STU-015",
+        "STU-018"
+      ],
+      "flagged_count": 7,
+      "summary": "1. Batch A Parent-Call List: 7 of 20 students require parent outreach.\n2. Academic Alert (<40 avg marks): 4 student(s) identified for remedial counseling.\n3. Fee Overdue Alert: 5 student(s) have pending overdue tuition balances.\n4. Priority Contacts: Vivaan Verma (STU-002), Aditya Gupta (STU-003), Arjun Sharma (STU-005), Krishna Nair (STU-009)....\n5. Weather Advisory (Ahmedabad): Max 6h rain chance is 0% (clear conditions for calls/visits)."
+    }
+  ]
+}
