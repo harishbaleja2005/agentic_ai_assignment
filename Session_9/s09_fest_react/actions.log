@@ -1,0 +1,10 @@
+[Q: What is the cost of 2 Alumni tickets on day 2 and the seats then left?] [Step 1] Action: ticket_price[2, Alumni] -> Observation: 650
+[Q: What is the cost of 2 Alumni tickets on day 2 and the seats then left?] [Step 2] Action: seats_left[2, Alumni] -> Observation: 49
+[Q: What is the cost of 4 Student tickets on day 1 and the seats then left?] [Step 1] Action: ticket_price[1, Student] -> Observation: 250
+[Q: What is the cost of 4 Student tickets on day 1 and the seats then left?] [Step 2] Action: seats_left[1, Student] -> Observation: 88
+[Q: What is the cost of 3 Guest tickets on day 3 and the seats then left?] [Step 1] Action: ticket_price[3, Guest] -> Observation: 1150
+[Q: What is the cost of 3 Guest tickets on day 3 and the seats then left?] [Step 2] Action: seats_left[3, Guest] -> Observation: 47
+[Q: What is the total price for 5 Student tickets on day 3?] [Step 1] Action: ticket_price[3, Student] -> Observation: 350
+[Q: How many Guest seats are left on day 1?] [Step 1] Action: seats_left[1, Guest] -> Observation: 10
+[Q: What is the cost of 2 Alumni tickets on day 3 and the seats then left?] [Step 1] Action: ticket_price[3, Alumni] -> Observation: 750
+[Q: What is the cost of 2 Alumni tickets on day 3 and the seats then left?] [Step 2] Action: seats_left[3, Alumni] -> Observation: 43
