@@ -1,0 +1,26 @@
+[
+  {
+    "step": 1,
+    "day": 12,
+    "item": "Sugar",
+    "Thought": "Day 12 Sugar demand tripled to 3x baseline, exhausting on-hand stock. Need immediate replenishment.",
+    "Action": "REORDER 90 units of Sugar immediately with 2-day supplier lead time.",
+    "Observation": "Order placed on Day 12 (within 1 day of spike); delivery scheduled for Day 14."
+  },
+  {
+    "step": 2,
+    "day": 13,
+    "item": "Atta",
+    "Thought": "RandomForest forecast predicts 31 units over the next 2 days while current stock is 22 units with 0 on order; proactive reorder required 1 day before predicted stock-out.",
+    "Action": "REORDER 35 units of Atta proactively ahead of predicted stock-out.",
+    "Observation": "Proactive order placed on Day 13; stock-out prevented upon Day 15 arrival."
+  },
+  {
+    "step": 3,
+    "day": 14,
+    "item": "Sugar",
+    "Thought": "Day 12 Sugar order of 90 units arrived autonomously without human intervention; verify inventory levels.",
+    "Action": "HOLD new orders and fulfill Day 14 Sugar demand from replenished stock.",
+    "Observation": "All Day 14 customer demand fulfilled with zero stock-outs."
+  }
+]
