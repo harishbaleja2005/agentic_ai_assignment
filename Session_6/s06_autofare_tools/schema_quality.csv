@@ -1,0 +1,9 @@
+prompt,expected_tool,vague_choice,precise_choice
+"My ride was 7.2 km with 6 minutes waiting at night, what do I pay?",estimate_fare,estimate_fare,estimate_fare
+How much is a daytime auto ride of 4.5 km with zero waiting?,estimate_fare,estimate_fare,estimate_fare
+"Our total auto bill came to Rs 180 for 4 friends, how much per person?",split_fare,estimate_fare,split_fare
+How much tip should I give the driver for a Rs 220 fare?,tip_suggestion,tip_suggestion,tip_suggestion
+Calculate the fare for 10 km with 12 mins traffic waiting during the day.,estimate_fare,estimate_fare,estimate_fare
+Split a Rs 95 rickshaw fare between 2 riders.,split_fare,split_fare,split_fare
+What is a fair tip on a short Rs 45 auto trip?,tip_suggestion,estimate_fare,tip_suggestion
+"Night ride of 3.0 km with 2 minutes waiting in Ahmedabad, total cost?",estimate_fare,estimate_fare,estimate_fare
