@@ -1,0 +1,17 @@
+--- RUN 1 ---
+Customer: meera
+Message : Hi, please book a Jain Veg lunch tiffin for me.
+Reply   : [Annapurna Ghar-Ka-Tiffin] Order confirmed for meera: Jain Veg tiffin (medium spice).
+Stored Long-Term Memory (meera): {"meal_type": "Jain Veg", "spice_level": null, "allergies": []}
+
+--- RUN 2 ---
+Customer: meera
+Message : Make sure my food is mild spice and strictly avoid peanuts and dairy.
+Reply   : [Annapurna Ghar-Ka-Tiffin] Spice preference on file for meera: mild spice.
+Stored Long-Term Memory (meera): {"meal_type": "Jain Veg", "spice_level": "mild", "allergies": ["dairy", "peanuts", "tree_nuts"]}
+
+--- RUN 3 ---
+Customer: meera
+Message : Send my usual tiffin for dinner tonight.
+Reply   : [Annapurna Ghar-Ka-Tiffin] Order confirmed for meera: Jain Veg tiffin (mild spice) | Strictly avoiding: dairy, peanuts, tree_nuts.
+Stored Long-Term Memory (meera): {"meal_type": "Jain Veg", "spice_level": "mild", "allergies": ["dairy", "peanuts", "tree_nuts"]}
