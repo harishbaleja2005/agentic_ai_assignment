@@ -1,0 +1,5 @@
+version,question,steps_taken,llm_calls,seconds,final_answer
+state_machine_scripted,Where is the refund of payer P0007's last failed payment?,3,0,0.01443,Payer P0007's last failed transaction is TXN00283 for INR 179.39; current refund status is IN_PROGRESS.
+langchain_llm_temp0,Where is the refund of payer P0007's last failed payment?,3,4,0.02172,Payer P0007's last failed transaction is TXN00283 for INR 179.39; current refund status is IN_PROGRESS.
+state_machine_scripted,Where is the refund of payer P0003's last failed payment?,3,0,0.0106,Payer P0003's last failed transaction is TXN00267 for INR 1450.58; current refund status is PROCESSED.
+langchain_llm_temp0,Where is the refund of payer P0003's last failed payment?,3,4,0.01368,Payer P0003's last failed transaction is TXN00267 for INR 1450.58; current refund status is PROCESSED.
