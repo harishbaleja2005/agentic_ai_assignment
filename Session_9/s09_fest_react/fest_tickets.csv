@@ -1,0 +1,10 @@
+fest_name,day,category,price_inr,seats_total,seats_sold
+TechnoUtsav 2026,1,Student,250,300,212
+TechnoUtsav 2026,1,Alumni,600,120,108
+TechnoUtsav 2026,1,Guest,1000,80,70
+TechnoUtsav 2026,2,Student,350,300,194
+TechnoUtsav 2026,2,Alumni,650,120,71
+TechnoUtsav 2026,2,Guest,1050,80,53
+TechnoUtsav 2026,3,Student,350,300,121
+TechnoUtsav 2026,3,Alumni,750,120,77
+TechnoUtsav 2026,3,Guest,1150,80,33
