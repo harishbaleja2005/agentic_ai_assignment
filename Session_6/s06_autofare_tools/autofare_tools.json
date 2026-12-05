@@ -1,0 +1,65 @@
+{
+  "tools": [
+    {
+      "name": "estimate_fare",
+      "description": "Calculate the total Ahmedabad auto-rickshaw fare in Indian Rupees (INR) given ride distance in kilometers (`distance_km`), traffic/signal waiting time in minutes (`waiting_minutes`), and whether the trip takes place at night (`is_night`, 11 PM to 5 AM). Use this whenever a user asks how much a ride costs or provides distance/waiting/night details.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "distance_km": {
+            "type": "number",
+            "description": "Trip distance in kilometers (km), e.g. 7.2."
+          },
+          "waiting_minutes": {
+            "type": "integer",
+            "description": "Total waiting time in minutes during the ride, e.g. 6."
+          },
+          "is_night": {
+            "type": "boolean",
+            "description": "True if the ride occurs during night hours (25% surcharge), otherwise False."
+          }
+        },
+        "required": [
+          "distance_km"
+        ]
+      }
+    },
+    {
+      "name": "split_fare",
+      "description": "Divide a total auto-rickshaw fare in INR (`total`) equally among a given number of passengers (`riders`). Use this when a user asks how much each person owes or wants to share/split a bill.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "total": {
+            "type": "number",
+            "description": "Total fare amount in Indian Rupees (INR) to be split."
+          },
+          "riders": {
+            "type": "integer",
+            "description": "Number of passengers sharing the ride (must be >= 1)."
+          }
+        },
+        "required": [
+          "total",
+          "riders"
+        ]
+      }
+    },
+    {
+      "name": "tip_suggestion",
+      "description": "Compute a recommended driver tip in Indian Rupees (INR) equal to 5% of the total ride fare (`total`), with a minimum tip of Rs 5. Use this when a user asks how much tip or gratuity to leave the auto driver.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "total": {
+            "type": "number",
+            "description": "Total auto-rickshaw fare in Indian Rupees (INR)."
+          }
+        },
+        "required": [
+          "total"
+        ]
+      }
+    }
+  ]
+}
