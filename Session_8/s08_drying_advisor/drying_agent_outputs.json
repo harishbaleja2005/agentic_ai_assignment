@@ -1,0 +1,94 @@
+[
+  {
+    "user_message": "When should I hang my bedsheets out to dry in Ahmedabad today?",
+    "extracted_city": "Ahmedabad",
+    "tool_calls": [
+      "get_hourly_forecast",
+      "best_drying_window",
+      "advisory"
+    ],
+    "window": {
+      "city": "Ahmedabad",
+      "start_time": "2026-12-06T09:00",
+      "end_time": "2026-12-06T11:00",
+      "window_label": "09:00 to 12:00",
+      "hours": 3,
+      "avg_temperature_2m": 29.67,
+      "avg_relative_humidity_2m": 44.0,
+      "avg_precipitation_probability": 1.67
+    },
+    "advisory": "Good for drying",
+    "reply": "For Ahmedabad, the best 3-hour laundry drying window is 09:00 to 12:00 with an average temperature of 29.67\u00b0C. Based on the rain and humidity forecast, our recommendation is: Good for drying."
+  },
+  {
+    "user_message": "Can you check laundry drying conditions for Ahmedabd right now?",
+    "extracted_city": "Ahmedabad",
+    "tool_calls": [
+      "get_hourly_forecast",
+      "best_drying_window",
+      "advisory"
+    ],
+    "window": {
+      "city": "Ahmedabad",
+      "start_time": "2026-12-06T09:00",
+      "end_time": "2026-12-06T11:00",
+      "window_label": "09:00 to 12:00",
+      "hours": 3,
+      "avg_temperature_2m": 29.67,
+      "avg_relative_humidity_2m": 44.0,
+      "avg_precipitation_probability": 1.67
+    },
+    "advisory": "Good for drying",
+    "reply": "For Ahmedabad, the best 3-hour laundry drying window is 09:00 to 12:00 with an average temperature of 29.67\u00b0C. Based on the rain and humidity forecast, our recommendation is: Good for drying."
+  },
+  {
+    "user_message": "What is the best 3-hour slot to dry clothes in Surat?",
+    "extracted_city": "Surat",
+    "tool_calls": [
+      "get_hourly_forecast",
+      "best_drying_window",
+      "advisory"
+    ],
+    "window": {
+      "city": "Surat",
+      "start_time": "2026-12-06T03:00",
+      "end_time": "2026-12-06T05:00",
+      "window_label": "03:00 to 06:00",
+      "hours": 3,
+      "avg_temperature_2m": 25.5,
+      "avg_relative_humidity_2m": 70.0,
+      "avg_precipitation_probability": 21.67
+    },
+    "advisory": "Dry near a fan",
+    "reply": "For Surat, the best 3-hour laundry drying window is 03:00 to 06:00 with an average temperature of 25.5\u00b0C. Based on the rain and humidity forecast, our recommendation is: Dry near a fan."
+  },
+  {
+    "user_message": "Will my washed clothes dry outside in Rajkot today?",
+    "extracted_city": "Rajkot",
+    "tool_calls": [
+      "get_hourly_forecast",
+      "best_drying_window",
+      "advisory"
+    ],
+    "window": {
+      "city": "Rajkot",
+      "start_time": "2026-12-06T17:00",
+      "end_time": "2026-12-06T19:00",
+      "window_label": "17:00 to 20:00",
+      "hours": 3,
+      "avg_temperature_2m": 26.3,
+      "avg_relative_humidity_2m": 56.0,
+      "avg_precipitation_probability": 5.0
+    },
+    "advisory": "Good for drying",
+    "reply": "For Rajkot, the best 3-hour laundry drying window is 17:00 to 20:00 with an average temperature of 26.3\u00b0C. Based on the rain and humidity forecast, our recommendation is: Good for drying."
+  },
+  {
+    "user_message": "When is the best time to dry my laundry outside today?",
+    "extracted_city": null,
+    "tool_calls": [],
+    "window": null,
+    "advisory": null,
+    "reply": "I would be happy to check the best laundry drying window for you, but your message did not mention a city. Could you please tell me which city (such as Ahmedabad, Surat, or Rajkot) you want the forecast for?"
+  }
+]
