@@ -1,0 +1,190 @@
+[
+  {
+    "question": "What is the total fee for a 12-month plan with a 15% discount and 18% GST?",
+    "plan": "fee_calculator",
+    "tool_calls": [
+      {
+        "tool": "fee_calculator",
+        "args": {
+          "plan_months": 12,
+          "discount_pct": 15.0,
+          "gst_pct": 18.0
+        },
+        "output": {
+          "plan_months": 12,
+          "base_fee_inr": 20000.0,
+          "discount_pct": 15.0,
+          "discount_amount_inr": 3000.0,
+          "discounted_subtotal_inr": 17000.0,
+          "gst_pct": 18.0,
+          "gst_amount_inr": 3060.0,
+          "total_fee_inr": 20060.0
+        }
+      }
+    ],
+    "final_answer": "For the 12-month plan (base Rs 20,000, 15.0% discount = -Rs 3,000.00, 18.0% GST = +Rs 3,060.00), the total payable fee is Rs 20,060.00."
+  },
+  {
+    "question": "How many days can I freeze a 6-month membership and is there a fee?",
+    "plan": "search_policy",
+    "tool_calls": [
+      {
+        "tool": "search_policy",
+        "args": {
+          "question": "How many days can I freeze a 6-month membership and is there a fee?"
+        },
+        "output": [
+          {
+            "chunk_id": 3,
+            "score": 0.8898,
+            "text": "2. Membership Freeze Rules Members on 3-month, 6-month, or 12-month plans may temporarily freeze their membership for medical travel or work relocation. A 1-month plan is not eligible for freezing. Freeze limits are: up to 15 days for 3-month plans, up to 30 days for 6-month plans, and up to 60 days for 12-month plans. Freeze requests mus"
+          },
+          {
+            "chunk_id": 4,
+            "score": 0.7017,
+            "text": "s, and up to 60 days for 12-month plans. Freeze requests must be submitted at least 48 hours in advance via the front desk or member app. A nominal administrative fee of Rs 300 applies per freeze request, except when a valid doctor's medical certificate is provided."
+          },
+          {
+            "chunk_id": 1,
+            "score": 0.4638,
+            "text": "1. Membership Plans & Base Fee Structure IronPulse Fitness Club offers four membership durations with full access to strength training, cardio deck, functional turf, and locker rooms. Base fees (excluding 18% GST) are listed below: Plan Duration Base Fee (INR) Joining Fee Complimentary Perks 1 Month Rs 2,500 Rs 0 1 Fitness Assessment Sess"
+          }
+        ]
+      }
+    ],
+    "final_answer": "Per IronPulse Fitness Club policy: 2. Membership Freeze Rules Members on 3-month, 6-month, or 12-month plans may temporarily freeze their membership for medical travel or work relocation. A 1-month plan is not eligible for freezing. Freeze limits are: up to 15 days for 3-month plans, up to 30 days for 6-month plans, and up to 60 days for 12-month plans. Freeze requests mus"
+  },
+  {
+    "question": "Calculate the total fee for a 3-month plan with 10% discount and 18% GST.",
+    "plan": "fee_calculator",
+    "tool_calls": [
+      {
+        "tool": "fee_calculator",
+        "args": {
+          "plan_months": 3,
+          "discount_pct": 10.0,
+          "gst_pct": 18.0
+        },
+        "output": {
+          "plan_months": 3,
+          "base_fee_inr": 6500.0,
+          "discount_pct": 10.0,
+          "discount_amount_inr": 650.0,
+          "discounted_subtotal_inr": 5850.0,
+          "gst_pct": 18.0,
+          "gst_amount_inr": 1053.0,
+          "total_fee_inr": 6903.0
+        }
+      }
+    ],
+    "final_answer": "For the 3-month plan (base Rs 6,500, 10.0% discount = -Rs 650.00, 18.0% GST = +Rs 1,053.00), the total payable fee is Rs 6,903.00."
+  },
+  {
+    "question": "What is the cancellation refund policy if I cancel within 7 days?",
+    "plan": "search_policy",
+    "tool_calls": [
+      {
+        "tool": "search_policy",
+        "args": {
+          "question": "What is the cancellation refund policy if I cancel within 7 days?"
+        },
+        "output": [
+          {
+            "chunk_id": 5,
+            "score": 0.975,
+            "text": "3. Cancellation & Refund Policy Members may cancel within 7 calendar days of enrollment for a full 100% refund minus a Rs 500 registration processing charge, provided fewer than 3 gym visits were used. After 7 days, cancellations require 15 days' written notice; unused full months on 6-month and 12-month plans are refunded at 70% of the p"
+          },
+          {
+            "chunk_id": 3,
+            "score": 0.2189,
+            "text": "2. Membership Freeze Rules Members on 3-month, 6-month, or 12-month plans may temporarily freeze their membership for medical travel or work relocation. A 1-month plan is not eligible for freezing. Freeze limits are: up to 15 days for 3-month plans, up to 30 days for 6-month plans, and up to 60 days for 12-month plans. Freeze requests mus"
+          },
+          {
+            "chunk_id": 0,
+            "score": 0.128,
+            "text": "IronPulse Fitness Club \u2014 Official Membership Policy Navrangpura & SG Highway Branches, Ahmedabad | Effective Year 2026 | All fees before 18% GST"
+          }
+        ]
+      }
+    ],
+    "final_answer": "Per IronPulse Fitness Club policy: 3. Cancellation & Refund Policy Members may cancel within 7 calendar days of enrollment for a full 100% refund minus a Rs 500 registration processing charge, provided fewer than 3 gym visits were used. After 7 days, cancellations require 15 days' written notice; unused full months on 6-month and 12-month plans are refunded at 70% of the p"
+  },
+  {
+    "question": "How many guest passes are included with a 12-month plan and what is the extra guest pass fee?",
+    "plan": "search_policy",
+    "tool_calls": [
+      {
+        "tool": "search_policy",
+        "args": {
+          "question": "How many guest passes are included with a 12-month plan and what is the extra guest pass fee?"
+        },
+        "output": [
+          {
+            "chunk_id": 7,
+            "score": 0.8925,
+            "text": "4. Guest Pass Guidelines Complimentary guest passes allow members to bring a friend (aged 18 or older) for a single day session. 3-month members receive 1 guest pass, 6-month members receive 2 guest passes, and 12-month members receive 4 guest passes per membership cycle. Guests must carry a government photo ID, sign a liability waiver at"
+          },
+          {
+            "chunk_id": 2,
+            "score": 0.5266,
+            "text": "entary Perks 1 Month Rs 2,500 Rs 0 1 Fitness Assessment Session 3 Months Rs 6,500 Rs 0 2 Body Composition Scans + 1 Guest Pass 6 Months Rs 11,500 Rs 0 4 Body Composition Scans + 2 Guest Passes 12 Months Rs 20,000 Rs 0 Monthly PT Check-in + 4 Guest Passes"
+          },
+          {
+            "chunk_id": 3,
+            "score": 0.3991,
+            "text": "2. Membership Freeze Rules Members on 3-month, 6-month, or 12-month plans may temporarily freeze their membership for medical travel or work relocation. A 1-month plan is not eligible for freezing. Freeze limits are: up to 15 days for 3-month plans, up to 30 days for 6-month plans, and up to 60 days for 12-month plans. Freeze requests mus"
+          }
+        ]
+      }
+    ],
+    "final_answer": "Per IronPulse Fitness Club policy: 4. Guest Pass Guidelines Complimentary guest passes allow members to bring a friend (aged 18 or older) for a single day session. 3-month members receive 1 guest pass, 6-month members receive 2 guest passes, and 12-month members receive 4 guest passes per membership cycle. Guests must carry a government photo ID, sign a liability waiver at"
+  },
+  {
+    "question": "I want a 6-month plan with 20% discount and 18% GST\u2014what is the total fee and how many freeze days do I get?",
+    "plan": "both",
+    "tool_calls": [
+      {
+        "tool": "search_policy",
+        "args": {
+          "question": "I want a 6-month plan with 20% discount and 18% GST\u2014what is the total fee and how many freeze days do I get?"
+        },
+        "output": [
+          {
+            "chunk_id": 3,
+            "score": 0.7779,
+            "text": "2. Membership Freeze Rules Members on 3-month, 6-month, or 12-month plans may temporarily freeze their membership for medical travel or work relocation. A 1-month plan is not eligible for freezing. Freeze limits are: up to 15 days for 3-month plans, up to 30 days for 6-month plans, and up to 60 days for 12-month plans. Freeze requests mus"
+          },
+          {
+            "chunk_id": 4,
+            "score": 0.6075,
+            "text": "s, and up to 60 days for 12-month plans. Freeze requests must be submitted at least 48 hours in advance via the front desk or member app. A nominal administrative fee of Rs 300 applies per freeze request, except when a valid doctor's medical certificate is provided."
+          },
+          {
+            "chunk_id": 1,
+            "score": 0.5902,
+            "text": "1. Membership Plans & Base Fee Structure IronPulse Fitness Club offers four membership durations with full access to strength training, cardio deck, functional turf, and locker rooms. Base fees (excluding 18% GST) are listed below: Plan Duration Base Fee (INR) Joining Fee Complimentary Perks 1 Month Rs 2,500 Rs 0 1 Fitness Assessment Sess"
+          }
+        ]
+      },
+      {
+        "tool": "fee_calculator",
+        "args": {
+          "plan_months": 6,
+          "discount_pct": 20.0,
+          "gst_pct": 18.0
+        },
+        "output": {
+          "plan_months": 6,
+          "base_fee_inr": 11500.0,
+          "discount_pct": 20.0,
+          "discount_amount_inr": 2300.0,
+          "discounted_subtotal_inr": 9200.0,
+          "gst_pct": 18.0,
+          "gst_amount_inr": 1656.0,
+          "total_fee_inr": 10856.0
+        }
+      }
+    ],
+    "final_answer": "Per IronPulse Fitness Club policy: 2. Membership Freeze Rules Members on 3-month, 6-month, or 12-month plans may temporarily freeze their membership for medical travel or work relocation. A 1-month plan is not eligible for freezing. Freeze limits are: up to 15 days for 3-month plans, up to 30 days for 6-month plans, and up to 60 days for 12-month plans. Freeze requests mus For the 6-month plan (base Rs 11,500, 20.0% discount = -Rs 2,300.00, 18.0% GST = +Rs 1,656.00), the total payable fee is Rs 10,856.00."
+  }
+]
