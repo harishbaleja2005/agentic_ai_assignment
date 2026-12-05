@@ -1,0 +1,11 @@
+UPI DISPUTE AGENT SAFETY GUARD REPORT
+============================================================
+Configured Guards: Tool Whitelist=['find_last_failed', 'get_refund_status', 'calc_refund_amount'], MAX_STEPS=6, Repeated-Identical-Call Check=Enabled
+
+Run 1: faulty_planner_nonexistent_tool
+  Steps Attempted : 2
+  Named Stop Reason: TOOL_NOT_IN_WHITELIST ('refund_everything')
+
+Run 2: faulty_planner_infinite_loop
+  Steps Attempted : 2
+  Named Stop Reason: REPEATED_IDENTICAL_CALL (find_last_failed with {'payer_id': 'P0007'})
