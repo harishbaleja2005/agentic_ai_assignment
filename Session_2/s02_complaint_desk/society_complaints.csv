@@ -1,0 +1,41 @@
+msg_id,flat_no,message,expected_action
+MSG-001,A-402,Seepage and continuous water drip from ceiling pipe in flat A-402.,call_plumber
+MSG-002,B-402,"Emergency! Wing lift stuck between 2nd and 3rd floor, reported by B-402.",call_electrician
+MSG-003,A-401,Garbage bag left outside staircase landing near flat A-401.,create_ticket
+MSG-004,D-202,Urgent: Water pipe leaking heavily in bathroom of flat D-202.,call_plumber
+MSG-005,A-302,"Emergency! Wing lift stuck between 2nd and 3rd floor, reported by A-302.",call_electrician
+MSG-006,A-102,Loud music party past midnight disturbing sleep in flat A-102.,notify_secretary
+MSG-007,D-201,"Elevator doors not opening and display flickering, complaint from D-201.",call_electrician
+MSG-008,C-102,"Kitchen sink tap is broken and water is overflowing in C-102, please send help.",call_plumber
+MSG-009,D-202,No electricity in bedroom and hall circuit of flat D-202 since morning.,call_electrician
+MSG-010,B-102,"Elevator doors not opening and display flickering, complaint from B-102.",call_electrician
+MSG-011,A-401,"Main inlet valve leaking near balcony of A-401, wasting water.",call_plumber
+MSG-012,A-401,No electricity in bedroom and hall circuit of flat A-401 since morning.,call_electrician
+MSG-013,C-101,"Main inlet valve leaking near balcony of C-101, wasting water.",call_plumber
+MSG-014,A-402,Visitor car parked in reserved slot of flat A-402 since last night.,notify_secretary
+MSG-015,C-201,Overflowing dustbin in basement corridor reported by C-201.,create_ticket
+MSG-016,B-301,Garbage bag left outside staircase landing near flat B-301.,create_ticket
+MSG-017,A-201,Housekeeping missed wet waste collection today for flat A-201.,create_ticket
+MSG-018,C-201,"Kitchen sink tap is broken and water is overflowing in C-201, please send help.",call_plumber
+MSG-019,A-401,"Unauthorized bike blocking driveway gate, reported by resident of A-401.",notify_secretary
+MSG-020,D-302,Overflowing dustbin in basement corridor reported by D-302.,create_ticket
+MSG-021,B-201,No electricity in bedroom and hall circuit of flat B-201 since morning.,call_electrician
+MSG-022,B-302,Overflowing dustbin in basement corridor reported by B-302.,create_ticket
+MSG-023,A-301,Late night shouting and loud TV volume from adjacent flat reported by A-301.,notify_secretary
+MSG-024,B-201,Late night shouting and loud TV volume from adjacent flat reported by B-201.,notify_secretary
+MSG-025,B-402,"Elevator doors not opening and display flickering, complaint from B-402.",call_electrician
+MSG-026,D-101,MCB tripping repeatedly and burning smell near meter box of D-101.,call_electrician
+MSG-027,C-301,"Kitchen sink tap is broken and water is overflowing in C-301, please send help.",call_plumber
+MSG-028,A-201,Voltage fluctuation and short circuit spark in lobby panel near A-201.,call_electrician
+MSG-029,C-102,"Kitchen sink tap is broken and water is overflowing in C-102, please send help.",call_plumber
+MSG-030,C-301,"Lift stopped suddenly with power trip on lobby floor, resident of C-301.",call_electrician
+MSG-031,D-402,Neighbor double-parked in basement slot allotted to D-402.,notify_secretary
+MSG-032,D-302,"Elevator doors not opening and display flickering, complaint from D-302.",call_electrician
+MSG-033,B-101,"Lift stopped suddenly with power trip on lobby floor, resident of B-101.",call_electrician
+MSG-034,C-101,Dry trash scattered near shaft duct beside flat C-101.,create_ticket
+MSG-035,D-102,MCB tripping repeatedly and burning smell near meter box of D-102.,call_electrician
+MSG-036,B-101,Continuous drilling and renovation noise after 9 PM near flat B-101.,notify_secretary
+MSG-037,A-302,Urgent: Water pipe leaking heavily in bathroom of flat A-302.,call_plumber
+MSG-038,B-102,Housekeeping missed wet waste collection today for flat B-102.,create_ticket
+MSG-039,D-202,Loud music party past midnight disturbing sleep in flat D-202.,notify_secretary
+MSG-040,D-101,Neighbor double-parked in basement slot allotted to D-101.,notify_secretary
