@@ -1,0 +1,4 @@
+run_source,autonomy,reactivity,proactivity
+agent_log.csv,1.0,1.0,1.0
+ml_only_log.csv,0.0,0.0,0.0
+react_trace.json,0.6667,1.0,1.0
