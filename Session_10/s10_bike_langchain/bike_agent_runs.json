@@ -1,0 +1,230 @@
+[
+  {
+    "question": "What is the cheapest listing in Surat under Rs 60,000?",
+    "tool_calls": [
+      {
+        "tool": "search_listings",
+        "args": {
+          "city": "Surat",
+          "max_price": 60000
+        },
+        "output": [
+          {
+            "listing_id": "BK0298",
+            "brand": "SuryaRide",
+            "model_year": 2013,
+            "km_driven": 73512,
+            "price_inr": 25500,
+            "city": "Surat"
+          },
+          {
+            "listing_id": "BK0036",
+            "brand": "SuryaRide",
+            "model_year": 2012,
+            "km_driven": 87022,
+            "price_inr": 27500,
+            "city": "Surat"
+          },
+          {
+            "listing_id": "BK0237",
+            "brand": "SuryaRide",
+            "model_year": 2012,
+            "km_driven": 75508,
+            "price_inr": 28500,
+            "city": "Surat"
+          },
+          {
+            "listing_id": "BK0118",
+            "brand": "SuryaRide",
+            "model_year": 2014,
+            "km_driven": 82777,
+            "price_inr": 28500,
+            "city": "Surat"
+          },
+          {
+            "listing_id": "BK0027",
+            "brand": "Garuda",
+            "model_year": 2014,
+            "km_driven": 82203,
+            "price_inr": 32500,
+            "city": "Surat"
+          },
+          {
+            "listing_id": "BK0019",
+            "brand": "Garuda",
+            "model_year": 2012,
+            "km_driven": 56588,
+            "price_inr": 33000,
+            "city": "Surat"
+          },
+          {
+            "listing_id": "BK0289",
+            "brand": "SuryaRide",
+            "model_year": 2014,
+            "km_driven": 64188,
+            "price_inr": 36000,
+            "city": "Surat"
+          },
+          {
+            "listing_id": "BK0181",
+            "brand": "Garuda",
+            "model_year": 2014,
+            "km_driven": 69323,
+            "price_inr": 37000,
+            "city": "Surat"
+          },
+          {
+            "listing_id": "BK0216",
+            "brand": "Veloce",
+            "model_year": 2013,
+            "km_driven": 90698,
+            "price_inr": 39000,
+            "city": "Surat"
+          },
+          {
+            "listing_id": "BK0011",
+            "brand": "NarmadaX",
+            "model_year": 2013,
+            "km_driven": 95000,
+            "price_inr": 39500,
+            "city": "Surat"
+          }
+        ]
+      }
+    ],
+    "answer": "The cheapest listing in Surat under Rs 60,000 is BK0298 \u2014 a 2013 SuryaRide with 73,512 km priced at Rs 25,500 (out of 10 matching listings)."
+  },
+  {
+    "question": "What is the average price of a Veloce two-wheeler?",
+    "tool_calls": [
+      {
+        "tool": "average_price",
+        "args": {
+          "brand": "Veloce"
+        },
+        "output": {
+          "brand": "Veloce",
+          "count": 66,
+          "average_price_inr": 60416.67,
+          "min_price_inr": 35000,
+          "max_price_inr": 89000
+        }
+      }
+    ],
+    "answer": "Across 66 listings, the average price for Veloce is Rs 60,416.67 (ranging from Rs 35,000 to Rs 89,000)."
+  },
+  {
+    "question": "Find the cheapest bike in Ahmedabad under Rs 45,000.",
+    "tool_calls": [
+      {
+        "tool": "search_listings",
+        "args": {
+          "city": "Ahmedabad",
+          "max_price": 45000
+        },
+        "output": [
+          {
+            "listing_id": "BK0125",
+            "brand": "Garuda",
+            "model_year": 2012,
+            "km_driven": 95000,
+            "price_inr": 24000,
+            "city": "Ahmedabad"
+          },
+          {
+            "listing_id": "BK0097",
+            "brand": "SuryaRide",
+            "model_year": 2016,
+            "km_driven": 67595,
+            "price_inr": 37500,
+            "city": "Ahmedabad"
+          },
+          {
+            "listing_id": "BK0290",
+            "brand": "SuryaRide",
+            "model_year": 2014,
+            "km_driven": 67816,
+            "price_inr": 37500,
+            "city": "Ahmedabad"
+          },
+          {
+            "listing_id": "BK0269",
+            "brand": "NarmadaX",
+            "model_year": 2012,
+            "km_driven": 89015,
+            "price_inr": 38000,
+            "city": "Ahmedabad"
+          },
+          {
+            "listing_id": "BK0260",
+            "brand": "Garuda",
+            "model_year": 2013,
+            "km_driven": 59146,
+            "price_inr": 39000,
+            "city": "Ahmedabad"
+          },
+          {
+            "listing_id": "BK0059",
+            "brand": "SuryaRide",
+            "model_year": 2016,
+            "km_driven": 67256,
+            "price_inr": 39500,
+            "city": "Ahmedabad"
+          },
+          {
+            "listing_id": "BK0157",
+            "brand": "Garuda",
+            "model_year": 2014,
+            "km_driven": 74643,
+            "price_inr": 40500,
+            "city": "Ahmedabad"
+          },
+          {
+            "listing_id": "BK0249",
+            "brand": "SuryaRide",
+            "model_year": 2012,
+            "km_driven": 56481,
+            "price_inr": 41000,
+            "city": "Ahmedabad"
+          },
+          {
+            "listing_id": "BK0007",
+            "brand": "Veloce",
+            "model_year": 2014,
+            "km_driven": 85818,
+            "price_inr": 42000,
+            "city": "Ahmedabad"
+          },
+          {
+            "listing_id": "BK0285",
+            "brand": "NarmadaX",
+            "model_year": 2012,
+            "km_driven": 95000,
+            "price_inr": 42500,
+            "city": "Ahmedabad"
+          }
+        ]
+      }
+    ],
+    "answer": "The cheapest listing in Ahmedabad under Rs 45,000 is BK0125 \u2014 a 2012 Garuda with 95,000 km priced at Rs 24,000 (out of 10 matching listings)."
+  },
+  {
+    "question": "What is the average price for brand AetherMoto?",
+    "tool_calls": [
+      {
+        "tool": "average_price",
+        "args": {
+          "brand": "AetherMoto"
+        },
+        "output": {
+          "brand": "AetherMoto",
+          "count": 45,
+          "average_price_inr": 90911.11,
+          "min_price_inr": 60000,
+          "max_price_inr": 114500
+        }
+      }
+    ],
+    "answer": "Across 45 listings, the average price for AetherMoto is Rs 90,911.11 (ranging from Rs 60,000 to Rs 114,500)."
+  }
+]
