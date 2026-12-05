@@ -1,0 +1,362 @@
+[
+  {
+    "msg_id": "MSG-001",
+    "flat_no": "A-402",
+    "message": "Seepage and continuous water drip from ceiling pipe in flat A-402.",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak, urgency=normal) reported for A-402.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-002",
+    "flat_no": "B-402",
+    "message": "Emergency! Wing lift stuck between 2nd and 3rd floor, reported by B-402.",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (lift_stuck, urgency=high) reported for B-402.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-003",
+    "flat_no": "A-401",
+    "message": "Garbage bag left outside staircase landing near flat A-401.",
+    "expected_action": "create_ticket",
+    "chosen_action": "create_ticket",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"create_ticket\", \"reason\": \"Facility maintenance/housekeeping task (garbage, urgency=normal) for A-401.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-004",
+    "flat_no": "D-202",
+    "message": "Urgent: Water pipe leaking heavily in bathroom of flat D-202.",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak, urgency=high) reported for D-202.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-005",
+    "flat_no": "A-302",
+    "message": "Emergency! Wing lift stuck between 2nd and 3rd floor, reported by A-302.",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (lift_stuck, urgency=high) reported for A-302.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-006",
+    "flat_no": "A-102",
+    "message": "Loud music party past midnight disturbing sleep in flat A-102.",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Resident bylaw/dispute issue (noise, urgency=medium) at A-102.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-007",
+    "flat_no": "D-201",
+    "message": "Elevator doors not opening and display flickering, complaint from D-201.",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (lift_stuck, urgency=normal) reported for D-201.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-008",
+    "flat_no": "C-102",
+    "message": "Kitchen sink tap is broken and water is overflowing in C-102, please send help.",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak, urgency=medium) reported for C-102.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-009",
+    "flat_no": "D-202",
+    "message": "No electricity in bedroom and hall circuit of flat D-202 since morning.",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (power_cut, urgency=normal) reported for D-202.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-010",
+    "flat_no": "B-102",
+    "message": "Elevator doors not opening and display flickering, complaint from B-102.",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (lift_stuck, urgency=normal) reported for B-102.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-011",
+    "flat_no": "A-401",
+    "message": "Main inlet valve leaking near balcony of A-401, wasting water.",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak, urgency=normal) reported for A-401.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-012",
+    "flat_no": "A-401",
+    "message": "No electricity in bedroom and hall circuit of flat A-401 since morning.",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (power_cut, urgency=normal) reported for A-401.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-013",
+    "flat_no": "C-101",
+    "message": "Main inlet valve leaking near balcony of C-101, wasting water.",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak, urgency=normal) reported for C-101.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-014",
+    "flat_no": "A-402",
+    "message": "Visitor car parked in reserved slot of flat A-402 since last night.",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Resident bylaw/dispute issue (parking_dispute, urgency=normal) at A-402.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-015",
+    "flat_no": "C-201",
+    "message": "Overflowing dustbin in basement corridor reported by C-201.",
+    "expected_action": "create_ticket",
+    "chosen_action": "create_ticket",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"create_ticket\", \"reason\": \"Facility maintenance/housekeeping task (garbage, urgency=medium) for C-201.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-016",
+    "flat_no": "B-301",
+    "message": "Garbage bag left outside staircase landing near flat B-301.",
+    "expected_action": "create_ticket",
+    "chosen_action": "create_ticket",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"create_ticket\", \"reason\": \"Facility maintenance/housekeeping task (garbage, urgency=normal) for B-301.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-017",
+    "flat_no": "A-201",
+    "message": "Housekeeping missed wet waste collection today for flat A-201.",
+    "expected_action": "create_ticket",
+    "chosen_action": "create_ticket",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"create_ticket\", \"reason\": \"Facility maintenance/housekeeping task (garbage, urgency=normal) for A-201.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-018",
+    "flat_no": "C-201",
+    "message": "Kitchen sink tap is broken and water is overflowing in C-201, please send help.",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak, urgency=medium) reported for C-201.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-019",
+    "flat_no": "A-401",
+    "message": "Unauthorized bike blocking driveway gate, reported by resident of A-401.",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Resident bylaw/dispute issue (parking_dispute, urgency=medium) at A-401.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-020",
+    "flat_no": "D-302",
+    "message": "Overflowing dustbin in basement corridor reported by D-302.",
+    "expected_action": "create_ticket",
+    "chosen_action": "create_ticket",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"create_ticket\", \"reason\": \"Facility maintenance/housekeeping task (garbage, urgency=medium) for D-302.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-021",
+    "flat_no": "B-201",
+    "message": "No electricity in bedroom and hall circuit of flat B-201 since morning.",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (power_cut, urgency=normal) reported for B-201.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-022",
+    "flat_no": "B-302",
+    "message": "Overflowing dustbin in basement corridor reported by B-302.",
+    "expected_action": "create_ticket",
+    "chosen_action": "create_ticket",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"create_ticket\", \"reason\": \"Facility maintenance/housekeeping task (garbage, urgency=medium) for B-302.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-023",
+    "flat_no": "A-301",
+    "message": "Late night shouting and loud TV volume from adjacent flat reported by A-301.",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Resident bylaw/dispute issue (noise, urgency=normal) at A-301.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-024",
+    "flat_no": "B-201",
+    "message": "Late night shouting and loud TV volume from adjacent flat reported by B-201.",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Resident bylaw/dispute issue (noise, urgency=normal) at B-201.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-025",
+    "flat_no": "B-402",
+    "message": "Elevator doors not opening and display flickering, complaint from B-402.",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (lift_stuck, urgency=normal) reported for B-402.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-026",
+    "flat_no": "D-101",
+    "message": "MCB tripping repeatedly and burning smell near meter box of D-101.",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (power_cut, urgency=high) reported for D-101.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-027",
+    "flat_no": "C-301",
+    "message": "Kitchen sink tap is broken and water is overflowing in C-301, please send help.",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak, urgency=medium) reported for C-301.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-028",
+    "flat_no": "A-201",
+    "message": "Voltage fluctuation and short circuit spark in lobby panel near A-201.",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (power_cut, urgency=high) reported for A-201.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-029",
+    "flat_no": "C-102",
+    "message": "Kitchen sink tap is broken and water is overflowing in C-102, please send help.",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak, urgency=medium) reported for C-102.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-030",
+    "flat_no": "C-301",
+    "message": "Lift stopped suddenly with power trip on lobby floor, resident of C-301.",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (lift_stuck, urgency=normal) reported for C-301.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-031",
+    "flat_no": "D-402",
+    "message": "Neighbor double-parked in basement slot allotted to D-402.",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Resident bylaw/dispute issue (parking_dispute, urgency=normal) at D-402.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-032",
+    "flat_no": "D-302",
+    "message": "Elevator doors not opening and display flickering, complaint from D-302.",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (lift_stuck, urgency=normal) reported for D-302.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-033",
+    "flat_no": "B-101",
+    "message": "Lift stopped suddenly with power trip on lobby floor, resident of B-101.",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (lift_stuck, urgency=normal) reported for B-101.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-034",
+    "flat_no": "C-101",
+    "message": "Dry trash scattered near shaft duct beside flat C-101.",
+    "expected_action": "create_ticket",
+    "chosen_action": "create_ticket",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"create_ticket\", \"reason\": \"Facility maintenance/housekeeping task (garbage, urgency=normal) for C-101.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-035",
+    "flat_no": "D-102",
+    "message": "MCB tripping repeatedly and burning smell near meter box of D-102.",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (power_cut, urgency=high) reported for D-102.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-036",
+    "flat_no": "B-101",
+    "message": "Continuous drilling and renovation noise after 9 PM near flat B-101.",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Resident bylaw/dispute issue (noise, urgency=normal) at B-101.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-037",
+    "flat_no": "A-302",
+    "message": "Urgent: Water pipe leaking heavily in bathroom of flat A-302.",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak, urgency=high) reported for A-302.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-038",
+    "flat_no": "B-102",
+    "message": "Housekeeping missed wet waste collection today for flat B-102.",
+    "expected_action": "create_ticket",
+    "chosen_action": "create_ticket",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"create_ticket\", \"reason\": \"Facility maintenance/housekeeping task (garbage, urgency=normal) for B-102.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-039",
+    "flat_no": "D-202",
+    "message": "Loud music party past midnight disturbing sleep in flat D-202.",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Resident bylaw/dispute issue (noise, urgency=medium) at D-202.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  },
+  {
+    "msg_id": "MSG-040",
+    "flat_no": "D-101",
+    "message": "Neighbor double-parked in basement slot allotted to D-101.",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "provider": "offline_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Resident bylaw/dispute issue (parking_dispute, urgency=normal) at D-101.\", \"note\": \"No GEMINI_API_KEY env var or Ollama server detected (URLError)\"}"
+  }
+]
