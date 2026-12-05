@@ -1,0 +1,8 @@
+--> REQUEST : {"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "RawJSONRPCClient", "version": "1.0.0"}}}
+<-- RESPONSE: {"jsonrpc": "2.0", "id": 1, "result": {"protocolVersion": "2024-11-05", "capabilities": {"tools": {}, "resources": {}, "prompts": {}}, "serverInfo": {"name": "PenguinMCPServer", "version": "1.0.0"}}}
+--> REQUEST : {"jsonrpc": "2.0", "method": "notifications/initialized"}
+<-- (Notification sent; no response expected)
+--> REQUEST : {"jsonrpc": "2.0", "id": 2, "method": "tools/list"}
+<-- RESPONSE: {"jsonrpc": "2.0", "id": 2, "result": {"tools": [{"name": "species_stats", "description": "Return mean bill length (mm) and body mass (g) for a penguin species.", "inputSchema": {"type": "object", "properties": {"species": {"type": "string"}}, "required": ["species"]}}, {"name": "island_count", "description": "Return the count of non-null penguin observations on a given island.", "inputSchema": {"type": "object", "properties": {"island": {"type": "string"}}, "required": ["island"]}}]}}
+--> REQUEST : {"jsonrpc": "2.0", "id": 3, "method": "tools/call", "params": {"name": "species_stats", "arguments": {"species": "Gentoo"}}}
+<-- RESPONSE: {"jsonrpc": "2.0", "id": 3, "result": {"content": [{"type": "text", "text": "{\"species\": \"Gentoo\", \"count\": 119, \"mean_bill_length_mm\": 47.68, \"mean_body_mass_g\": 5095.09}"}], "structuredContent": {"species": "Gentoo", "count": 119, "mean_bill_length_mm": 47.68, "mean_body_mass_g": 5095.09}, "isError": false}}
