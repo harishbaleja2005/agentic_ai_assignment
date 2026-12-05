@@ -1,0 +1,7 @@
+question,true_answer,react_answer,direct_answer,react_steps
+What is the cost of 2 Alumni tickets on day 2 and the seats then left?,Rs 1300 and 47 seats left,Rs 1300 and 47 seats left,Rs 1000 and 50 seats left,2
+What is the cost of 4 Student tickets on day 1 and the seats then left?,Rs 1000 and 84 seats left,Rs 1000 and 84 seats left,Rs 1000 and 50 seats left,2
+What is the cost of 3 Guest tickets on day 3 and the seats then left?,Rs 3450 and 44 seats left,Rs 3450 and 44 seats left,Rs 1000 and 50 seats left,2
+What is the total price for 5 Student tickets on day 3?,Rs 1750,Rs 1750,Rs 500,1
+How many Guest seats are left on day 1?,10 seats left,10 seats left,50 seats left,1
+What is the cost of 2 Alumni tickets on day 3 and the seats then left?,Rs 1500 and 41 seats left,Rs 1500 and 41 seats left,Rs 1000 and 50 seats left,2
