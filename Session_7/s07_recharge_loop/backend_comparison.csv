@@ -1,0 +1,19 @@
+backend,message,chosen_tool,correct,seconds
+ollama,Check mobile data and call usage for subscriber SUB001,usage_of,1,0.01138
+ollama,Recommend the cheapest recharge plan for 12.5 GB data and 600 call minutes,recommend_plan,1,0.00111
+ollama,Show usage details for subscriber SUB015,usage_of,1,0.00353
+ollama,Suggest a recharge plan for 42 GB data and 2500 minutes,recommend_plan,1,0.00066
+ollama,What is the current usage of subscriber SUB042?,usage_of,1,0.00303
+ollama,Find the best plan for 4.0 GB data and 200 minutes of calls,recommend_plan,1,0.00081
+gemini,Check mobile data and call usage for subscriber SUB001,usage_of,1,0.00276
+gemini,Recommend the cheapest recharge plan for 12.5 GB data and 600 call minutes,recommend_plan,1,4e-05
+gemini,Show usage details for subscriber SUB015,usage_of,1,0.00232
+gemini,Suggest a recharge plan for 42 GB data and 2500 minutes,recommend_plan,1,4e-05
+gemini,What is the current usage of subscriber SUB042?,usage_of,1,0.00222
+gemini,Find the best plan for 4.0 GB data and 200 minutes of calls,recommend_plan,1,3e-05
+hf_flan_t5,Check mobile data and call usage for subscriber SUB001,usage_of,1,0.00263
+hf_flan_t5,Recommend the cheapest recharge plan for 12.5 GB data and 600 call minutes,recommend_plan,1,0.00045
+hf_flan_t5,Show usage details for subscriber SUB015,usage_of,1,0.00274
+hf_flan_t5,Suggest a recharge plan for 42 GB data and 2500 minutes,recommend_plan,1,0.00037
+hf_flan_t5,What is the current usage of subscriber SUB042?,usage_of,1,0.00263
+hf_flan_t5,Find the best plan for 4.0 GB data and 200 minutes of calls,recommend_plan,1,0.00031
