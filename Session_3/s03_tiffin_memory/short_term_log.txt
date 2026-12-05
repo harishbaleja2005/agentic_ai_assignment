@@ -1,0 +1,62 @@
+Service: Annapurna Ghar-Ka-Tiffin | Short-Term Memory Limit: deque(maxlen=5)
+========================================================================
+
+Turn 1:
+  User : Hi, I want to start a lunch tiffin subscription.
+  Agent: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Standard Veg tiffin (medium spice).
+  Short-Term Memory (len=1/5):
+    [1] U: Hi, I want to start a lunch tiffin subscription. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Standard Veg tiffin (medium spice).
+
+Turn 2:
+  User : I prefer a Pure Veg meal.
+  Agent: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (medium spice).
+  Short-Term Memory (len=2/5):
+    [1] U: Hi, I want to start a lunch tiffin subscription. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Standard Veg tiffin (medium spice).
+    [2] U: I prefer a Pure Veg meal. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (medium spice).
+
+Turn 3:
+  User : Keep the spice level mild please.
+  Agent: [Annapurna Ghar-Ka-Tiffin] Spice preference on file for rohan: mild spice.
+  Short-Term Memory (len=3/5):
+    [1] U: Hi, I want to start a lunch tiffin subscription. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Standard Veg tiffin (medium spice).
+    [2] U: I prefer a Pure Veg meal. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (medium spice).
+    [3] U: Keep the spice level mild please. -> A: [Annapurna Ghar-Ka-Tiffin] Spice preference on file for rohan: mild spice.
+
+Turn 4:
+  User : Also I am allergic to peanuts, strictly no peanuts.
+  Agent: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (mild spice) | Strictly avoiding: peanuts, tree_nuts.
+  Short-Term Memory (len=4/5):
+    [1] U: Hi, I want to start a lunch tiffin subscription. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Standard Veg tiffin (medium spice).
+    [2] U: I prefer a Pure Veg meal. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (medium spice).
+    [3] U: Keep the spice level mild please. -> A: [Annapurna Ghar-Ka-Tiffin] Spice preference on file for rohan: mild spice.
+    [4] U: Also I am allergic to peanuts, strictly no peanuts. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (mild spice) | Strictly avoiding: peanuts, tree_nuts.
+
+Turn 5:
+  User : What time does lunch delivery arrive?
+  Agent: [Annapurna Ghar-Ka-Tiffin] Lunch tiffins dispatch at 12:15 PM and dinner at 7:45 PM for rohan.
+  Short-Term Memory (len=5/5):
+    [1] U: Hi, I want to start a lunch tiffin subscription. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Standard Veg tiffin (medium spice).
+    [2] U: I prefer a Pure Veg meal. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (medium spice).
+    [3] U: Keep the spice level mild please. -> A: [Annapurna Ghar-Ka-Tiffin] Spice preference on file for rohan: mild spice.
+    [4] U: Also I am allergic to peanuts, strictly no peanuts. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (mild spice) | Strictly avoiding: peanuts, tree_nuts.
+    [5] U: What time does lunch delivery arrive? -> A: [Annapurna Ghar-Ka-Tiffin] Lunch tiffins dispatch at 12:15 PM and dinner at 7:45 PM for rohan.
+
+Turn 6:
+  User : Great, book my tiffin for tomorrow.
+  Agent: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (mild spice).
+  Short-Term Memory (len=5/5):
+    [1] U: I prefer a Pure Veg meal. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (medium spice).
+    [2] U: Keep the spice level mild please. -> A: [Annapurna Ghar-Ka-Tiffin] Spice preference on file for rohan: mild spice.
+    [3] U: Also I am allergic to peanuts, strictly no peanuts. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (mild spice) | Strictly avoiding: peanuts, tree_nuts.
+    [4] U: What time does lunch delivery arrive? -> A: [Annapurna Ghar-Ka-Tiffin] Lunch tiffins dispatch at 12:15 PM and dinner at 7:45 PM for rohan.
+    [5] U: Great, book my tiffin for tomorrow. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (mild spice).
+
+Turn 7:
+  User : Send my usual tiffin again on Friday.
+  Agent: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (mild spice) | Strictly avoiding: peanuts, tree_nuts.
+  Short-Term Memory (len=5/5):
+    [1] U: Keep the spice level mild please. -> A: [Annapurna Ghar-Ka-Tiffin] Spice preference on file for rohan: mild spice.
+    [2] U: Also I am allergic to peanuts, strictly no peanuts. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (mild spice) | Strictly avoiding: peanuts, tree_nuts.
+    [3] U: What time does lunch delivery arrive? -> A: [Annapurna Ghar-Ka-Tiffin] Lunch tiffins dispatch at 12:15 PM and dinner at 7:45 PM for rohan.
+    [4] U: Great, book my tiffin for tomorrow. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (mild spice).
+    [5] U: Send my usual tiffin again on Friday. -> A: [Annapurna Ghar-Ka-Tiffin] Order confirmed for rohan: Pure Veg tiffin (mild spice) | Strictly avoiding: peanuts, tree_nuts.
