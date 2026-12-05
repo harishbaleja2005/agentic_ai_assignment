@@ -1,0 +1,3 @@
+think_version,total_messages,matched_expected_action,accuracy_pct
+rule_based_think,40,40,100.0
+llm_think_temp_0,40,40,100.0
