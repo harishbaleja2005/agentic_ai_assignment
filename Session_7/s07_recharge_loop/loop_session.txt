@@ -1,0 +1,38 @@
+RECHARGE AGENT EVENT LOOP | Backend: gemini
+====================================================================
+
+[Message 1]
+  Perception : Check mobile data and call usage for subscriber SUB001
+  Decision   : {"tool": "usage_of", "args": {"subscriber_id": "SUB001"}}
+  Tool Result: {"subscriber_id": "SUB001", "data_gb": 22.79, "calls_min": 910, "current_plan_inr": 479, "found": true}
+  Output     : Subscriber SUB001 used 22.79 GB and 910 min on current plan Rs 479.
+
+[Message 2]
+  Perception : Recommend the cheapest recharge plan for 12.5 GB data and 600 call minutes
+  Decision   : {"tool": "recommend_plan", "args": {"data_gb": 12.5, "calls_min": 500}}
+  Tool Result: {"recommended_plan_inr": 299, "plan_name": "Value 299", "allowance_data_gb": 15.0, "allowance_calls_min": 800, "requested_data_gb": 12.5, "requested_calls_min": 500}
+  Output     : Recommended plan for 12.5 GB & 500 min: Value 299 (Rs 299).
+
+[Message 3]
+  Perception : Show usage details for subscriber SUB015
+  Decision   : {"tool": "usage_of", "args": {"subscriber_id": "SUB015"}}
+  Tool Result: {"subscriber_id": "SUB015", "data_gb": 40.98, "calls_min": 2938, "current_plan_inr": 479, "found": true}
+  Output     : Subscriber SUB015 used 40.98 GB and 2938 min on current plan Rs 479.
+
+[Message 4]
+  Perception : Suggest a recharge plan for 42 GB data and 2500 minutes
+  Decision   : {"tool": "recommend_plan", "args": {"data_gb": 42.0, "calls_min": 2500}}
+  Tool Result: {"recommended_plan_inr": 719, "plan_name": "Ultra 719", "allowance_data_gb": 60.0, "allowance_calls_min": 5000, "requested_data_gb": 42.0, "requested_calls_min": 2500}
+  Output     : Recommended plan for 42.0 GB & 2500 min: Ultra 719 (Rs 719).
+
+[Message 5]
+  Perception : What is the current usage of subscriber SUB042?
+  Decision   : {"tool": "usage_of", "args": {"subscriber_id": "SUB042"}}
+  Tool Result: {"subscriber_id": "SUB042", "data_gb": 15.74, "calls_min": 256, "current_plan_inr": 479, "found": true}
+  Output     : Subscriber SUB042 used 15.74 GB and 256 min on current plan Rs 479.
+
+[Message 6]
+  Perception : Find the best plan for 4.0 GB data and 200 minutes of calls
+  Decision   : {"tool": "recommend_plan", "args": {"data_gb": 4.0, "calls_min": 200}}
+  Tool Result: {"recommended_plan_inr": 199, "plan_name": "Basic 199", "allowance_data_gb": 5.0, "allowance_calls_min": 300, "requested_data_gb": 4.0, "requested_calls_min": 200}
+  Output     : Recommended plan for 4.0 GB & 200 min: Basic 199 (Rs 199).
