@@ -1,0 +1,11 @@
+{
+  "meera": {
+    "meal_type": "Jain Veg",
+    "spice_level": "mild",
+    "allergies": [
+      "dairy",
+      "peanuts",
+      "tree_nuts"
+    ]
+  }
+}
