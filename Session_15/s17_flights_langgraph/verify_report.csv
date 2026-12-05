@@ -1,9 +1,0 @@
-question,tool_value,pandas_value,match
-What were the total airline passengers in 1955?,3408,3408,True
-Which was the busiest month in 1960?,July (622),July (622),True
-What was the percentage growth in passengers from 1950 to 1960?,240.9%,240.9%,True
-What were the total passengers and busiest month in 1958?,August (505),August (505),True
-Calculate the percentage passenger growth from 1949 to 1955.,124.2%,124.2%,True
-Which month had the highest passengers in 1952?,August (242),August (242),True
-What were the total passengers in 1945?,OUT_OF_RANGE(1945),OUT_OF_RANGE(1945),True
-What was the passenger growth percentage from 1958 to 1965?,OUT_OF_RANGE(1965),OUT_OF_RANGE(1965),True
