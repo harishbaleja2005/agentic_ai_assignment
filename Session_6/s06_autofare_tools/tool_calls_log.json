@@ -1,0 +1,84 @@
+[
+  {
+    "prompt": "My ride was 7.2 km with 6 minutes waiting at night, what do I pay?",
+    "chosen_tool": "estimate_fare",
+    "arguments": {
+      "distance_km": 7.2,
+      "waiting_minutes": 6,
+      "is_night": true
+    },
+    "tool_output": 152,
+    "provider": "simulated_precise_schema_temp0"
+  },
+  {
+    "prompt": "How much is a daytime auto ride of 4.5 km with zero waiting?",
+    "chosen_tool": "estimate_fare",
+    "arguments": {
+      "distance_km": 4.5,
+      "waiting_minutes": 0,
+      "is_night": false
+    },
+    "tool_output": 72,
+    "provider": "simulated_precise_schema_temp0"
+  },
+  {
+    "prompt": "Our total auto bill came to Rs 180 for 4 friends, how much per person?",
+    "chosen_tool": "split_fare",
+    "arguments": {
+      "total": 180.0,
+      "riders": 4
+    },
+    "tool_output": 45.0,
+    "provider": "simulated_precise_schema_temp0"
+  },
+  {
+    "prompt": "How much tip should I give the driver for a Rs 220 fare?",
+    "chosen_tool": "tip_suggestion",
+    "arguments": {
+      "total": 220.0
+    },
+    "tool_output": 11,
+    "provider": "simulated_precise_schema_temp0"
+  },
+  {
+    "prompt": "Calculate the fare for 10 km with 12 mins traffic waiting during the day.",
+    "chosen_tool": "estimate_fare",
+    "arguments": {
+      "distance_km": 10.0,
+      "waiting_minutes": 12,
+      "is_night": false
+    },
+    "tool_output": 173,
+    "provider": "simulated_precise_schema_temp0"
+  },
+  {
+    "prompt": "Split a Rs 95 rickshaw fare between 2 riders.",
+    "chosen_tool": "split_fare",
+    "arguments": {
+      "total": 95.0,
+      "riders": 2
+    },
+    "tool_output": 47.5,
+    "provider": "simulated_precise_schema_temp0"
+  },
+  {
+    "prompt": "What is a fair tip on a short Rs 45 auto trip?",
+    "chosen_tool": "tip_suggestion",
+    "arguments": {
+      "total": 45.0
+    },
+    "tool_output": 5,
+    "provider": "simulated_precise_schema_temp0"
+  },
+  {
+    "prompt": "Night ride of 3.0 km with 2 minutes waiting in Ahmedabad, total cost?",
+    "chosen_tool": "estimate_fare",
+    "arguments": {
+      "distance_km": 3.0,
+      "waiting_minutes": 2,
+      "is_night": true
+    },
+    "tool_output": 69,
+    "provider": "simulated_precise_schema_temp0"
+  }
+]
