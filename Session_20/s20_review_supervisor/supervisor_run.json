@@ -1,0 +1,500 @@
+{
+  "reviews": [
+    {
+      "review_id": "REV-01",
+      "rating": 1,
+      "text": "Waited 40 minutes for a cold cappuccino and the staff barely acknowledged our table."
+    },
+    {
+      "review_id": "REV-02",
+      "rating": 2,
+      "text": "The iced pour-over tasted watered down and the Wi-Fi kept disconnecting every five minutes."
+    },
+    {
+      "review_id": "REV-03",
+      "rating": 1,
+      "text": "Found a chipped mug at our table and the paneer croissant arrived burnt on the edges."
+    },
+    {
+      "review_id": "REV-04",
+      "rating": 2,
+      "text": "AC was not working properly on a humid afternoon and the seating felt cramped."
+    },
+    {
+      "review_id": "REV-05",
+      "rating": 1,
+      "text": "Overpriced cold brew for a tiny glass and the billing counter got our order wrong twice."
+    },
+    {
+      "review_id": "REV-06",
+      "rating": 2,
+      "text": "Loud kitchen clatter right next to the reading corner ruined an otherwise quiet morning."
+    },
+    {
+      "review_id": "REV-07",
+      "rating": 2,
+      "text": "The hazelnut latte was overly sweet despite asking for less sugar, and service was slow."
+    },
+    {
+      "review_id": "REV-08",
+      "rating": 1,
+      "text": "Table was sticky from the previous guests and nobody came to wipe it for fifteen minutes."
+    },
+    {
+      "review_id": "REV-09",
+      "rating": 2,
+      "text": "Parking outside the Navrangpura lane is chaotic and the valet was nowhere to be found."
+    },
+    {
+      "review_id": "REV-10",
+      "rating": 1,
+      "text": "Stale brownie served at evening rush and the barista was dismissive when we mentioned it."
+    },
+    {
+      "review_id": "REV-11",
+      "rating": 3,
+      "text": "Decent filter coffee and calm courtyard vibe, though the snack menu is fairly limited."
+    },
+    {
+      "review_id": "REV-12",
+      "rating": 3,
+      "text": "Good espresso shot near SG Highway, just wish there were more power sockets for laptops."
+    },
+    {
+      "review_id": "REV-13",
+      "rating": 3,
+      "text": "Average avocado toast for the price, but the outdoor fairy-light seating is pleasant."
+    },
+    {
+      "review_id": "REV-14",
+      "rating": 4,
+      "text": "Loved the single-origin Chikmagalur roast and warm service from the morning crew."
+    },
+    {
+      "review_id": "REV-15",
+      "rating": 5,
+      "text": "Best Vietnamese iced coffee in Ahmedabad with fast Wi-Fi and peaceful terrace seating."
+    },
+    {
+      "review_id": "REV-16",
+      "rating": 5,
+      "text": "Freshly baked sourdough toasties and rich flat white made this my favourite study spot."
+    },
+    {
+      "review_id": "REV-17",
+      "rating": 4,
+      "text": "Cozy brick-wall interiors, polite baristas, and a well-balanced cortado."
+    },
+    {
+      "review_id": "REV-18",
+      "rating": 5,
+      "text": "Their cold brew tonic and cinnamon roll are unbeatable after an evening walk."
+    },
+    {
+      "review_id": "REV-19",
+      "rating": 4,
+      "text": "Great playlist, clean restrooms, and consistent espresso extraction every single visit."
+    },
+    {
+      "review_id": "REV-20",
+      "rating": 5,
+      "text": "Warm hospitality, prompt table service, and aromatic cardamom cold coffee."
+    },
+    {
+      "review_id": "REV-21",
+      "rating": 4,
+      "text": "Reliable high-speed Wi-Fi and ergonomic wooden chairs make remote work effortless here."
+    },
+    {
+      "review_id": "REV-22",
+      "rating": 5,
+      "text": "Rich dark hot chocolate and crisp almond biscotti served with genuine smiles."
+    },
+    {
+      "review_id": "REV-23",
+      "rating": 4,
+      "text": "Refreshing lemon iced tea and generous portions on the weekend brunch platter."
+    },
+    {
+      "review_id": "REV-24",
+      "rating": 5,
+      "text": "Spotless cafe floor, attentive staff, and silky microfoam on the cappuccino."
+    },
+    {
+      "review_id": "REV-25",
+      "rating": 4,
+      "text": "Lovely sunlit window seats and freshly ground beans you can smell from the gate."
+    },
+    {
+      "review_id": "REV-26",
+      "rating": 3,
+      "text": "Okay cappuccino and standard bakery items, convenient spot for a quick catch-up."
+    },
+    {
+      "review_id": "REV-27",
+      "rating": 5,
+      "text": "Exceptional mocha frappe and super friendly team who remembered my usual order."
+    },
+    {
+      "review_id": "REV-28",
+      "rating": 4,
+      "text": "Nice shaded patio in Gota with smooth cold coffee and zero rush during weekday afternoons."
+    },
+    {
+      "review_id": "REV-29",
+      "rating": 5,
+      "text": "Hands down the finest pour-over bar in town with knowledgeable, welcoming baristas."
+    },
+    {
+      "review_id": "REV-30",
+      "rating": 4,
+      "text": "Great value breakfast combo and peaceful ambiance away from main-road traffic."
+    }
+  ],
+  "tagged_reviews": [
+    {
+      "review_id": "REV-01",
+      "rating": 1,
+      "text": "Waited 40 minutes for a cold cappuccino and the staff barely acknowledged our table.",
+      "sentiment": "negative",
+      "theme": "Service & Speed"
+    },
+    {
+      "review_id": "REV-02",
+      "rating": 2,
+      "text": "The iced pour-over tasted watered down and the Wi-Fi kept disconnecting every five minutes.",
+      "sentiment": "negative",
+      "theme": "Ambiance & Facilities"
+    },
+    {
+      "review_id": "REV-03",
+      "rating": 1,
+      "text": "Found a chipped mug at our table and the paneer croissant arrived burnt on the edges.",
+      "sentiment": "negative",
+      "theme": "Ambiance & Facilities"
+    },
+    {
+      "review_id": "REV-04",
+      "rating": 2,
+      "text": "AC was not working properly on a humid afternoon and the seating felt cramped.",
+      "sentiment": "negative",
+      "theme": "Ambiance & Facilities"
+    },
+    {
+      "review_id": "REV-05",
+      "rating": 1,
+      "text": "Overpriced cold brew for a tiny glass and the billing counter got our order wrong twice.",
+      "sentiment": "negative",
+      "theme": "Service & Speed"
+    },
+    {
+      "review_id": "REV-06",
+      "rating": 2,
+      "text": "Loud kitchen clatter right next to the reading corner ruined an otherwise quiet morning.",
+      "sentiment": "negative",
+      "theme": "Ambiance & Facilities"
+    },
+    {
+      "review_id": "REV-07",
+      "rating": 2,
+      "text": "The hazelnut latte was overly sweet despite asking for less sugar, and service was slow.",
+      "sentiment": "negative",
+      "theme": "Service & Speed"
+    },
+    {
+      "review_id": "REV-08",
+      "rating": 1,
+      "text": "Table was sticky from the previous guests and nobody came to wipe it for fifteen minutes.",
+      "sentiment": "negative",
+      "theme": "Ambiance & Facilities"
+    },
+    {
+      "review_id": "REV-09",
+      "rating": 2,
+      "text": "Parking outside the Navrangpura lane is chaotic and the valet was nowhere to be found.",
+      "sentiment": "negative",
+      "theme": "Service & Speed"
+    },
+    {
+      "review_id": "REV-10",
+      "rating": 1,
+      "text": "Stale brownie served at evening rush and the barista was dismissive when we mentioned it.",
+      "sentiment": "negative",
+      "theme": "Service & Speed"
+    },
+    {
+      "review_id": "REV-11",
+      "rating": 3,
+      "text": "Decent filter coffee and calm courtyard vibe, though the snack menu is fairly limited.",
+      "sentiment": "neutral",
+      "theme": "Ambiance & Facilities"
+    },
+    {
+      "review_id": "REV-12",
+      "rating": 3,
+      "text": "Good espresso shot near SG Highway, just wish there were more power sockets for laptops.",
+      "sentiment": "neutral",
+      "theme": "Ambiance & Facilities"
+    },
+    {
+      "review_id": "REV-13",
+      "rating": 3,
+      "text": "Average avocado toast for the price, but the outdoor fairy-light seating is pleasant.",
+      "sentiment": "neutral",
+      "theme": "Ambiance & Facilities"
+    },
+    {
+      "review_id": "REV-14",
+      "rating": 4,
+      "text": "Loved the single-origin Chikmagalur roast and warm service from the morning crew.",
+      "sentiment": "positive",
+      "theme": "Service & Speed"
+    },
+    {
+      "review_id": "REV-15",
+      "rating": 5,
+      "text": "Best Vietnamese iced coffee in Ahmedabad with fast Wi-Fi and peaceful terrace seating.",
+      "sentiment": "positive",
+      "theme": "Ambiance & Facilities"
+    },
+    {
+      "review_id": "REV-16",
+      "rating": 5,
+      "text": "Freshly baked sourdough toasties and rich flat white made this my favourite study spot.",
+      "sentiment": "positive",
+      "theme": "Coffee & Food"
+    },
+    {
+      "review_id": "REV-17",
+      "rating": 4,
+      "text": "Cozy brick-wall interiors, polite baristas, and a well-balanced cortado.",
+      "sentiment": "positive",
+      "theme": "Service & Speed"
+    },
+    {
+      "review_id": "REV-18",
+      "rating": 5,
+      "text": "Their cold brew tonic and cinnamon roll are unbeatable after an evening walk.",
+      "sentiment": "negative",
+      "theme": "Ambiance & Facilities"
+    },
+    {
+      "review_id": "REV-19",
+      "rating": 4,
+      "text": "Great playlist, clean restrooms, and consistent espresso extraction every single visit.",
+      "sentiment": "positive",
+      "theme": "Ambiance & Facilities"
+    },
+    {
+      "review_id": "REV-20",
+      "rating": 5,
+      "text": "Warm hospitality, prompt table service, and aromatic cardamom cold coffee.",
+      "sentiment": "negative",
+      "theme": "Service & Speed"
+    },
+    {
+      "review_id": "REV-21",
+      "rating": 4,
+      "text": "Reliable high-speed Wi-Fi and ergonomic wooden chairs make remote work effortless here.",
+      "sentiment": "positive",
+      "theme": "Ambiance & Facilities"
+    },
+    {
+      "review_id": "REV-22",
+      "rating": 5,
+      "text": "Rich dark hot chocolate and crisp almond biscotti served with genuine smiles.",
+      "sentiment": "positive",
+      "theme": "Coffee & Food"
+    },
+    {
+      "review_id": "REV-23",
+      "rating": 4,
+      "text": "Refreshing lemon iced tea and generous portions on the weekend brunch platter.",
+      "sentiment": "positive",
+      "theme": "Coffee & Food"
+    },
+    {
+      "review_id": "REV-24",
+      "rating": 5,
+      "text": "Spotless cafe floor, attentive staff, and silky microfoam on the cappuccino.",
+      "sentiment": "positive",
+      "theme": "Service & Speed"
+    },
+    {
+      "review_id": "REV-25",
+      "rating": 4,
+      "text": "Lovely sunlit window seats and freshly ground beans you can smell from the gate.",
+      "sentiment": "positive",
+      "theme": "Coffee & Food"
+    },
+    {
+      "review_id": "REV-26",
+      "rating": 3,
+      "text": "Okay cappuccino and standard bakery items, convenient spot for a quick catch-up.",
+      "sentiment": "neutral",
+      "theme": "Coffee & Food"
+    },
+    {
+      "review_id": "REV-27",
+      "rating": 5,
+      "text": "Exceptional mocha frappe and super friendly team who remembered my usual order.",
+      "sentiment": "positive",
+      "theme": "Service & Speed"
+    },
+    {
+      "review_id": "REV-28",
+      "rating": 4,
+      "text": "Nice shaded patio in Gota with smooth cold coffee and zero rush during weekday afternoons.",
+      "sentiment": "negative",
+      "theme": "Ambiance & Facilities"
+    },
+    {
+      "review_id": "REV-29",
+      "rating": 5,
+      "text": "Hands down the finest pour-over bar in town with knowledgeable, welcoming baristas.",
+      "sentiment": "positive",
+      "theme": "Service & Speed"
+    },
+    {
+      "review_id": "REV-30",
+      "rating": 4,
+      "text": "Great value breakfast combo and peaceful ambiance away from main-road traffic.",
+      "sentiment": "positive",
+      "theme": "Ambiance & Facilities"
+    }
+  ],
+  "top_themes": [
+    {
+      "theme": "Ambiance & Facilities",
+      "count": 14
+    },
+    {
+      "theme": "Service & Speed",
+      "count": 11
+    },
+    {
+      "theme": "Coffee & Food",
+      "count": 5
+    }
+  ],
+  "negative_replies": [
+    {
+      "review_id": "REV-01",
+      "rating": 1,
+      "theme": "Service & Speed",
+      "review_text": "Waited 40 minutes for a cold cappuccino and the staff barely acknowledged our table.",
+      "reply": "Thank you for flagging the issue with waited, minutes, cold at Sabarmati Brew & Roastery. We sincerely apologize for letting you down and have shared your feedback with our service & speed team to fix this immediately.",
+      "word_count": 37,
+      "revisions_used": 1,
+      "passed_all_checks": true,
+      "critic_reasons": []
+    },
+    {
+      "review_id": "REV-02",
+      "rating": 2,
+      "theme": "Ambiance & Facilities",
+      "review_text": "The iced pour-over tasted watered down and the Wi-Fi kept disconnecting every five minutes.",
+      "reply": "Thank you for flagging the issue with iced, pour, over at Sabarmati Brew & Roastery. We sincerely apologize for letting you down and have shared your feedback with our ambiance & facilities team to fix this immediately.",
+      "word_count": 37,
+      "revisions_used": 0,
+      "passed_all_checks": true,
+      "critic_reasons": []
+    },
+    {
+      "review_id": "REV-03",
+      "rating": 1,
+      "theme": "Ambiance & Facilities",
+      "review_text": "Found a chipped mug at our table and the paneer croissant arrived burnt on the edges.",
+      "reply": "Thank you for flagging the issue with found, chipped, table at Sabarmati Brew & Roastery. We sincerely apologize for letting you down and have shared your feedback with our ambiance & facilities team to fix this immediately.",
+      "word_count": 37,
+      "revisions_used": 1,
+      "passed_all_checks": true,
+      "critic_reasons": []
+    },
+    {
+      "review_id": "REV-04",
+      "rating": 2,
+      "theme": "Ambiance & Facilities",
+      "review_text": "AC was not working properly on a humid afternoon and the seating felt cramped.",
+      "reply": "Thank you for flagging the issue with working, properly, humid at Sabarmati Brew & Roastery. We sincerely apologize for letting you down and have shared your feedback with our ambiance & facilities team to fix this immediately.",
+      "word_count": 37,
+      "revisions_used": 0,
+      "passed_all_checks": true,
+      "critic_reasons": []
+    },
+    {
+      "review_id": "REV-05",
+      "rating": 1,
+      "theme": "Service & Speed",
+      "review_text": "Overpriced cold brew for a tiny glass and the billing counter got our order wrong twice.",
+      "reply": "Thank you for flagging the issue with overpriced, cold, brew at Sabarmati Brew & Roastery. We sincerely apologize for letting you down and have shared your feedback with our service & speed team to fix this immediately.",
+      "word_count": 37,
+      "revisions_used": 1,
+      "passed_all_checks": true,
+      "critic_reasons": []
+    },
+    {
+      "review_id": "REV-06",
+      "rating": 2,
+      "theme": "Ambiance & Facilities",
+      "review_text": "Loud kitchen clatter right next to the reading corner ruined an otherwise quiet morning.",
+      "reply": "Thank you for flagging the issue with loud, kitchen, clatter at Sabarmati Brew & Roastery. We sincerely apologize for letting you down and have shared your feedback with our ambiance & facilities team to fix this immediately.",
+      "word_count": 37,
+      "revisions_used": 0,
+      "passed_all_checks": true,
+      "critic_reasons": []
+    },
+    {
+      "review_id": "REV-07",
+      "rating": 2,
+      "theme": "Service & Speed",
+      "review_text": "The hazelnut latte was overly sweet despite asking for less sugar, and service was slow.",
+      "reply": "Thank you for flagging the issue with hazelnut, latte, overly at Sabarmati Brew & Roastery. We sincerely apologize for letting you down and have shared your feedback with our service & speed team to fix this immediately.",
+      "word_count": 37,
+      "revisions_used": 0,
+      "passed_all_checks": true,
+      "critic_reasons": []
+    },
+    {
+      "review_id": "REV-08",
+      "rating": 1,
+      "theme": "Ambiance & Facilities",
+      "review_text": "Table was sticky from the previous guests and nobody came to wipe it for fifteen minutes.",
+      "reply": "Thank you for flagging the issue with table, sticky, previous at Sabarmati Brew & Roastery. We sincerely apologize for letting you down and have shared your feedback with our ambiance & facilities team to fix this immediately.",
+      "word_count": 37,
+      "revisions_used": 0,
+      "passed_all_checks": true,
+      "critic_reasons": []
+    },
+    {
+      "review_id": "REV-09",
+      "rating": 2,
+      "theme": "Service & Speed",
+      "review_text": "Parking outside the Navrangpura lane is chaotic and the valet was nowhere to be found.",
+      "reply": "Thank you for flagging the issue with parking, outside, navrangpura at Sabarmati Brew & Roastery. We sincerely apologize for letting you down and have shared your feedback with our service & speed team to fix this immediately.",
+      "word_count": 37,
+      "revisions_used": 0,
+      "passed_all_checks": true,
+      "critic_reasons": []
+    },
+    {
+      "review_id": "REV-10",
+      "rating": 1,
+      "theme": "Service & Speed",
+      "review_text": "Stale brownie served at evening rush and the barista was dismissive when we mentioned it.",
+      "reply": "Thank you for flagging the issue with stale, brownie, served at Sabarmati Brew & Roastery. We sincerely apologize for letting you down and have shared your feedback with our service & speed team to fix this immediately.",
+      "word_count": 37,
+      "revisions_used": 0,
+      "passed_all_checks": true,
+      "critic_reasons": []
+    }
+  ],
+  "next_agent": "FINISH",
+  "supervisor_log": [
+    "Supervisor -> delegating to `tagger` agent.",
+    "Supervisor -> delegating to `summariser` agent.",
+    "Supervisor -> delegating to `replier` agent.",
+    "Supervisor -> all tasks complete; finishing workflow."
+  ],
+  "use_critic": true
+}
