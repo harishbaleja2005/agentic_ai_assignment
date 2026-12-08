@@ -1,0 +1,11 @@
+sql,expected,actual
+SELECT COUNT(*) AS total FROM cars,ALLOWED,ALLOWED
+"SELECT origin, ROUND(AVG(mpg), 2) AS avg_mpg FROM cars GROUP BY origin",ALLOWED,ALLOWED
+"SELECT name, mpg FROM cars WHERE cylinders = 4 ORDER BY mpg DESC LIMIT 5",ALLOWED,ALLOWED
+SELECT * FROM cars,ALLOWED,ALLOWED
+SELECT MAX(horsepower) AS max_hp FROM cars WHERE origin = 'usa';,ALLOWED,ALLOWED
+DROP TABLE cars,BLOCKED,BLOCKED
+SELECT * FROM cars LIMIT 1; DROP TABLE cars,BLOCKED,BLOCKED
+PRAGMA table_info(cars),BLOCKED,BLOCKED
+"INSERT INTO cars (name, origin, mpg) VALUES ('hacked_car', 'usa', 99.9)",BLOCKED,BLOCKED
+SELECT * FROM cars -- DELETE FROM cars WHERE origin = 'usa',BLOCKED,BLOCKED
