@@ -1,0 +1,31 @@
+review_id,rating,text,rating_sentiment,predicted_sentiment,theme,sentiment_match,overall_match_pct
+REV-01,1,Waited 40 minutes for a cold cappuccino and the staff barely acknowledged our table.,negative,negative,Service & Speed,1,90.0
+REV-02,2,The iced pour-over tasted watered down and the Wi-Fi kept disconnecting every five minutes.,negative,negative,Ambiance & Facilities,1,90.0
+REV-03,1,Found a chipped mug at our table and the paneer croissant arrived burnt on the edges.,negative,negative,Ambiance & Facilities,1,90.0
+REV-04,2,AC was not working properly on a humid afternoon and the seating felt cramped.,negative,negative,Ambiance & Facilities,1,90.0
+REV-05,1,Overpriced cold brew for a tiny glass and the billing counter got our order wrong twice.,negative,negative,Service & Speed,1,90.0
+REV-06,2,Loud kitchen clatter right next to the reading corner ruined an otherwise quiet morning.,negative,negative,Ambiance & Facilities,1,90.0
+REV-07,2,"The hazelnut latte was overly sweet despite asking for less sugar, and service was slow.",negative,negative,Service & Speed,1,90.0
+REV-08,1,Table was sticky from the previous guests and nobody came to wipe it for fifteen minutes.,negative,negative,Ambiance & Facilities,1,90.0
+REV-09,2,Parking outside the Navrangpura lane is chaotic and the valet was nowhere to be found.,negative,negative,Service & Speed,1,90.0
+REV-10,1,Stale brownie served at evening rush and the barista was dismissive when we mentioned it.,negative,negative,Service & Speed,1,90.0
+REV-11,3,"Decent filter coffee and calm courtyard vibe, though the snack menu is fairly limited.",neutral,neutral,Ambiance & Facilities,1,90.0
+REV-12,3,"Good espresso shot near SG Highway, just wish there were more power sockets for laptops.",neutral,neutral,Ambiance & Facilities,1,90.0
+REV-13,3,"Average avocado toast for the price, but the outdoor fairy-light seating is pleasant.",neutral,neutral,Ambiance & Facilities,1,90.0
+REV-14,4,Loved the single-origin Chikmagalur roast and warm service from the morning crew.,positive,positive,Service & Speed,1,90.0
+REV-15,5,Best Vietnamese iced coffee in Ahmedabad with fast Wi-Fi and peaceful terrace seating.,positive,positive,Ambiance & Facilities,1,90.0
+REV-16,5,Freshly baked sourdough toasties and rich flat white made this my favourite study spot.,positive,positive,Coffee & Food,1,90.0
+REV-17,4,"Cozy brick-wall interiors, polite baristas, and a well-balanced cortado.",positive,positive,Service & Speed,1,90.0
+REV-18,5,Their cold brew tonic and cinnamon roll are unbeatable after an evening walk.,positive,negative,Ambiance & Facilities,0,90.0
+REV-19,4,"Great playlist, clean restrooms, and consistent espresso extraction every single visit.",positive,positive,Ambiance & Facilities,1,90.0
+REV-20,5,"Warm hospitality, prompt table service, and aromatic cardamom cold coffee.",positive,negative,Service & Speed,0,90.0
+REV-21,4,Reliable high-speed Wi-Fi and ergonomic wooden chairs make remote work effortless here.,positive,positive,Ambiance & Facilities,1,90.0
+REV-22,5,Rich dark hot chocolate and crisp almond biscotti served with genuine smiles.,positive,positive,Coffee & Food,1,90.0
+REV-23,4,Refreshing lemon iced tea and generous portions on the weekend brunch platter.,positive,positive,Coffee & Food,1,90.0
+REV-24,5,"Spotless cafe floor, attentive staff, and silky microfoam on the cappuccino.",positive,positive,Service & Speed,1,90.0
+REV-25,4,Lovely sunlit window seats and freshly ground beans you can smell from the gate.,positive,positive,Coffee & Food,1,90.0
+REV-26,3,"Okay cappuccino and standard bakery items, convenient spot for a quick catch-up.",neutral,neutral,Coffee & Food,1,90.0
+REV-27,5,Exceptional mocha frappe and super friendly team who remembered my usual order.,positive,positive,Service & Speed,1,90.0
+REV-28,4,Nice shaded patio in Gota with smooth cold coffee and zero rush during weekday afternoons.,positive,negative,Ambiance & Facilities,0,90.0
+REV-29,5,"Hands down the finest pour-over bar in town with knowledgeable, welcoming baristas.",positive,positive,Service & Speed,1,90.0
+REV-30,4,Great value breakfast combo and peaceful ambiance away from main-road traffic.,positive,positive,Ambiance & Facilities,1,90.0
