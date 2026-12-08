@@ -1,0 +1,340 @@
+[
+  {
+    "question": "How do I optimize OpenGL polygon rendering and Z-buffer shading?",
+    "initial_plan": [
+      {
+        "tool": "retrieve",
+        "args": {
+          "query": "How do I optimize OpenGL polygon rendering and Z-buffer shading?"
+        }
+      },
+      {
+        "tool": "final_answer",
+        "args": {
+          "instruction": "Synthesize grounded answer from observations."
+        }
+      }
+    ],
+    "replanned": false,
+    "replan_error": null,
+    "revised_plan": null,
+    "best_retrieval_score": 0.8651,
+    "threshold": 0.05,
+    "observations": [
+      {
+        "step": 1,
+        "tool": "retrieve",
+        "args": {
+          "query": "How do I optimize OpenGL polygon rendering and Z-buffer shading?"
+        },
+        "best_score": 0.8651,
+        "output": [
+          {
+            "rank": 1,
+            "doc_id": 48,
+            "category": "comp.graphics",
+            "score": 0.8651,
+            "snippet": "[comp.graphics post #24] PostScript vector font rendering, Bezier spline curve subdivision, and X11 windowing graphics drivers. Need advice on double buffering "
+          },
+          {
+            "rank": 2,
+            "doc_id": 55,
+            "category": "comp.graphics",
+            "score": 0.8592,
+            "snippet": "[comp.graphics post #8] PostScript vector font rendering, Bezier spline curve subdivision, and X11 windowing graphics drivers. Need advice on double buffering a"
+          },
+          {
+            "rank": 3,
+            "doc_id": 5,
+            "category": "comp.graphics",
+            "score": 0.8581,
+            "snippet": "[comp.graphics post #16] PostScript vector font rendering, Bezier spline curve subdivision, and X11 windowing graphics drivers. Need advice on double buffering "
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "tool": "final_answer",
+        "output": "Matched category `comp.graphics` (score=0.8651): [comp.graphics post #24] PostScript vector font rendering, Bezier spline curve subdivision, and X11 windowing graphics drivers. Need advice on double buffering "
+      }
+    ],
+    "final_answer": "Matched category `comp.graphics` (score=0.8651): [comp.graphics post #24] PostScript vector font rendering, Bezier spline curve subdivision, and X11 windowing graphics drivers. Need advice on double buffering "
+  },
+  {
+    "question": "What causes ABS wheel speed sensor faults on a 4-cylinder car?",
+    "initial_plan": [
+      {
+        "tool": "retrieve",
+        "args": {
+          "query": "What causes ABS wheel speed sensor faults on a 4-cylinder car?"
+        }
+      },
+      {
+        "tool": "final_answer",
+        "args": {
+          "instruction": "Synthesize grounded answer from observations."
+        }
+      }
+    ],
+    "replanned": false,
+    "replan_error": null,
+    "revised_plan": null,
+    "best_retrieval_score": 0.9121,
+    "threshold": 0.05,
+    "observations": [
+      {
+        "step": 1,
+        "tool": "retrieve",
+        "args": {
+          "query": "What causes ABS wheel speed sensor faults on a 4-cylinder car?"
+        },
+        "best_score": 0.9121,
+        "output": [
+          {
+            "rank": 1,
+            "doc_id": 160,
+            "category": "rec.autos",
+            "score": 0.9121,
+            "snippet": "[rec.autos post #1] Replacing timing belt, water pump, and spark plugs on a 4-cylinder DOHC sedan engine. Checking ignition timing, fuel injector pressure, and "
+          },
+          {
+            "rank": 2,
+            "doc_id": 175,
+            "category": "rec.autos",
+            "score": 0.9121,
+            "snippet": "[rec.autos post #9] Replacing timing belt, water pump, and spark plugs on a 4-cylinder DOHC sedan engine. Checking ignition timing, fuel injector pressure, and "
+          },
+          {
+            "rank": 3,
+            "doc_id": 120,
+            "category": "rec.autos",
+            "score": 0.9121,
+            "snippet": "[rec.autos post #5] Replacing timing belt, water pump, and spark plugs on a 4-cylinder DOHC sedan engine. Checking ignition timing, fuel injector pressure, and "
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "tool": "final_answer",
+        "output": "Matched category `rec.autos` (score=0.9121): [rec.autos post #1] Replacing timing belt, water pump, and spark plugs on a 4-cylinder DOHC sedan engine. Checking ignition timing, fuel injector pressure, and "
+      }
+    ],
+    "final_answer": "Matched category `rec.autos` (score=0.9121): [rec.autos post #1] Replacing timing belt, water pump, and spark plugs on a 4-cylinder DOHC sedan engine. Checking ignition timing, fuel injector pressure, and "
+  },
+  {
+    "question": "What are the clinical trial outcomes for ACE inhibitors in hypertension?",
+    "initial_plan": [
+      {
+        "tool": "retrieve",
+        "args": {
+          "query": "What are the clinical trial outcomes for ACE inhibitors in hypertension?"
+        }
+      },
+      {
+        "tool": "final_answer",
+        "args": {
+          "instruction": "Synthesize grounded answer from observations."
+        }
+      }
+    ],
+    "replanned": false,
+    "replan_error": null,
+    "revised_plan": null,
+    "best_retrieval_score": 0.8199,
+    "threshold": 0.05,
+    "observations": [
+      {
+        "step": 1,
+        "tool": "retrieve",
+        "args": {
+          "query": "What are the clinical trial outcomes for ACE inhibitors in hypertension?"
+        },
+        "best_score": 0.8199,
+        "output": [
+          {
+            "rank": 1,
+            "doc_id": 242,
+            "category": "sci.med",
+            "score": 0.8199,
+            "snippet": "[sci.med post #4] Managing Type 2 diabetes mellitus through HbA1c glucose monitoring, dietary carbohydrate control, and insulin sensitivity. Consulting endocrin"
+          },
+          {
+            "rank": 2,
+            "doc_id": 294,
+            "category": "sci.med",
+            "score": 0.8199,
+            "snippet": "[sci.med post #8] Managing Type 2 diabetes mellitus through HbA1c glucose monitoring, dietary carbohydrate control, and insulin sensitivity. Consulting endocrin"
+          },
+          {
+            "rank": 3,
+            "doc_id": 210,
+            "category": "sci.med",
+            "score": 0.819,
+            "snippet": "[sci.med post #24] Managing Type 2 diabetes mellitus through HbA1c glucose monitoring, dietary carbohydrate control, and insulin sensitivity. Consulting endocri"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "tool": "final_answer",
+        "output": "Matched category `sci.med` (score=0.8199): [sci.med post #4] Managing Type 2 diabetes mellitus through HbA1c glucose monitoring, dietary carbohydrate control, and insulin sensitivity. Consulting endocrin"
+      }
+    ],
+    "final_answer": "Matched category `sci.med` (score=0.8199): [sci.med post #4] Managing Type 2 diabetes mellitus through HbA1c glucose monitoring, dietary carbohydrate control, and insulin sensitivity. Consulting endocrin"
+  },
+  {
+    "question": "Calculate the total cost for 2 SVGA monitors priced at 140 dollars each.",
+    "initial_plan": [
+      {
+        "tool": "retrieve",
+        "args": {
+          "query": "Calculate the total cost for 2 SVGA monitors priced at 140 dollars each."
+        }
+      },
+      {
+        "tool": "calculator",
+        "args": {
+          "expression": "140 * invalid_qty_abc"
+        }
+      },
+      {
+        "tool": "final_answer",
+        "args": {
+          "instruction": "Synthesize grounded answer from observations."
+        }
+      }
+    ],
+    "replanned": true,
+    "replan_error": "Unsupported or invalid expression element in '140 * invalid_qty_abc'.",
+    "revised_plan": [
+      {
+        "tool": "retrieve",
+        "args": {
+          "query": "Calculate the total cost for 2 SVGA monitors priced at 140 dollars each."
+        }
+      },
+      {
+        "tool": "calculator",
+        "args": {
+          "expression": "2 * 140"
+        }
+      },
+      {
+        "tool": "final_answer",
+        "args": {
+          "instruction": "Summarize retrieved listing and corrected calculation."
+        }
+      }
+    ],
+    "best_retrieval_score": 0.8967,
+    "threshold": 0.05,
+    "observations": [
+      {
+        "step": 1,
+        "tool": "retrieve",
+        "args": {
+          "query": "Calculate the total cost for 2 SVGA monitors priced at 140 dollars each."
+        },
+        "best_score": 0.8967,
+        "output": [
+          {
+            "rank": 1,
+            "doc_id": 350,
+            "category": "misc.forsale",
+            "score": 0.8967,
+            "snippet": "[misc.forsale post #1] For sale: gently used 15-inch SVGA CRT monitor, SCSI hard drive, and external 14.4k fax modem. Original boxes, manuals, and cables includ"
+          },
+          {
+            "rank": 2,
+            "doc_id": 319,
+            "category": "misc.forsale",
+            "score": 0.8967,
+            "snippet": "[misc.forsale post #5] For sale: gently used 15-inch SVGA CRT monitor, SCSI hard drive, and external 14.4k fax modem. Original boxes, manuals, and cables includ"
+          },
+          {
+            "rank": 3,
+            "doc_id": 359,
+            "category": "misc.forsale",
+            "score": 0.8954,
+            "snippet": "[misc.forsale post #29] For sale: gently used 15-inch SVGA CRT monitor, SCSI hard drive, and external 14.4k fax modem. Original boxes, manuals, and cables inclu"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "tool": "calculator",
+        "args": {
+          "expression": "2 * 140"
+        },
+        "output": 280.0
+      },
+      {
+        "step": 3,
+        "tool": "final_answer",
+        "output": "Matched category `misc.forsale` (score=0.8967): [misc.forsale post #1] For sale: gently used 15-inch SVGA CRT monitor, SCSI hard drive, and external 14.4k fax modem. Original boxes, manuals, and cables includ | Calculated result: 280.0"
+      }
+    ],
+    "final_answer": "Matched category `misc.forsale` (score=0.8967): [misc.forsale post #1] For sale: gently used 15-inch SVGA CRT monitor, SCSI hard drive, and external 14.4k fax modem. Original boxes, manuals, and cables includ | Calculated result: 280.0"
+  },
+  {
+    "question": "How do you make crispy Gujarati khaman dhokla batter?",
+    "initial_plan": [
+      {
+        "tool": "retrieve",
+        "args": {
+          "query": "How do you make crispy Gujarati khaman dhokla batter?"
+        }
+      },
+      {
+        "tool": "final_answer",
+        "args": {
+          "instruction": "Synthesize grounded answer from observations."
+        }
+      }
+    ],
+    "replanned": false,
+    "replan_error": null,
+    "revised_plan": null,
+    "best_retrieval_score": 0.0,
+    "threshold": 0.05,
+    "observations": [
+      {
+        "step": 1,
+        "tool": "retrieve",
+        "args": {
+          "query": "How do you make crispy Gujarati khaman dhokla batter?"
+        },
+        "best_score": 0.0,
+        "output": [
+          {
+            "rank": 1,
+            "doc_id": 0,
+            "category": "comp.graphics",
+            "score": 0.0,
+            "snippet": "[comp.graphics post #62] Converting 24-bit TIFF and TGA raster images to compressed JPEG and GIF formats without color banding. Discussing Floyd-Steinberg dithe"
+          },
+          {
+            "rank": 2,
+            "doc_id": 272,
+            "category": "sci.med",
+            "score": 0.0,
+            "snippet": "[sci.med post #80] Managing Type 2 diabetes mellitus through HbA1c glucose monitoring, dietary carbohydrate control, and insulin sensitivity. Consulting endocri"
+          },
+          {
+            "rank": 3,
+            "doc_id": 271,
+            "category": "sci.med",
+            "score": 0.0,
+            "snippet": "[sci.med post #56] Managing Type 2 diabetes mellitus through HbA1c glucose monitoring, dietary carbohydrate control, and insulin sensitivity. Consulting endocri"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "tool": "final_answer",
+        "output": "I don't know"
+      }
+    ],
+    "final_answer": "I don't know"
+  }
+]
