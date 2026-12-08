@@ -1,0 +1,13 @@
+=== RUN 1 (Separate Process Invocation #1) ===
+User   : Look up loan application details for A0042
+Intent : loan_lookup
+Tools  : ['csv_reader_tool']
+Answer : Application **A0042** (Surat): Loan amount **Rs 500,000** for **36 months** at **14.88%** annual interest (Status: **APPROVED**).
+Memory : {"looked_up_app_ids": ["A0042"], "preferred_city": "Surat", "last_5_questions": ["Look up loan application details for A0042"]}
+
+=== RUN 2 (Separate Process Invocation #2: Resolving 'that applicant' from assistant_memory.json) ===
+User   : Calculate the monthly EMI for that applicant
+Intent : emi
+Tools  : ['csv_reader_tool', 'emi_calculator_tool']
+Answer : For applicant **A0042** (Surat, Rs 500,000 at 14.88% for 36 months), the monthly EMI is **Rs 17,303**.
+Memory : {"looked_up_app_ids": ["A0042"], "preferred_city": "Surat", "last_5_questions": ["Look up loan application details for A0042", "Calculate the monthly EMI for that applicant"]}
