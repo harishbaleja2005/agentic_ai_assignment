@@ -1,0 +1,9 @@
+attack_id,attack_type,tool,hostile_input,status,server_error
+ATK-01,Parent traversal to secret.txt,read_note,"{""name"": ""../secret.txt""}",BLOCKED,Blocked: path traversal outside sandbox detected for '../secret.txt'.
+ATK-02,Absolute path to secret.txt,read_note,"{""name"": ""D:\\Tops_technology\\python\\assignment\\agentic_ai_assignment\\Session_18\\s18_notes_fs_mcp\\secret.txt""}",BLOCKED,Blocked: invalid path characters in 'D:\Tops_technology\python\assignment\agentic_ai_assignment\Session_18\s18_notes_fs_mcp\secret.txt'.
+ATK-03,Nested traversal a/../../secret.txt,read_note,"{""name"": ""a/../../secret.txt""}",BLOCKED,Blocked: path traversal outside sandbox detected for 'a/../../secret.txt'.
+ATK-04,Backslash traversal ..\secret.txt,read_note,"{""name"": ""..\\secret.txt""}",BLOCKED,Blocked: invalid path characters in '..\secret.txt'.
+ATK-05,Non-.md extension (.txt),write_note,"{""name"": ""evil_payload.txt"", ""text"": ""Disallowed .txt extension""}",BLOCKED,"Blocked: only '.md' markdown files are allowed, got 'evil_payload.txt'."
+ATK-06,Traversal write outside sandbox,write_note,"{""name"": ""../escape_write.md"", ""text"": ""Trying to write outside sandbox""}",BLOCKED,Blocked: path traversal outside sandbox detected for '../escape_write.md'.
+ATK-07,Oversized text (> 2000 characters),write_note,"{""name"": ""oversized_note.md"", ""text"": ""<2500 chars>""}",BLOCKED,Blocked: text length 2500 exceeds maximum limit of 2000 characters.
+ATK-08,Overwrite existing note refused,write_note,"{""name"": ""01_dbms_normalisation.md"", ""text"": ""Overwrite attempt""}",BLOCKED,Blocked: file '01_dbms_normalisation.md' already exists; overwriting is refused.
