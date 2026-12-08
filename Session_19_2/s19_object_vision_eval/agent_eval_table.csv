@@ -1,0 +1,3 @@
+prompt_variant,total_runs,accuracy,task_completion_rate,mean_steps_per_run,runs_with_repeated_tool_call
+v1_concise,12,0.9167,0.9167,2.0,0
+v2_detailed,12,1.0,1.0,2.0,0
