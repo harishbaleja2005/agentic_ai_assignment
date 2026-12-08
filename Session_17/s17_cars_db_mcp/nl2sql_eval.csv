@@ -1,0 +1,7 @@
+question,generated_sql,agent_answer,pandas_answer,match
+How many cars in the dataset originate from Japan?,SELECT COUNT(*) AS val FROM cars WHERE origin = 'japan',86,86,True
+What is the average mpg of European cars rounded to 2 decimal places?,"SELECT ROUND(AVG(mpg), 2) AS val FROM cars WHERE origin = 'europe'",29.28,29.28,True
+What is the highest mpg across all cars in the table?,SELECT MAX(mpg) AS val FROM cars,41.0,41.0,True
+Count how many cars have 8 cylinders.,SELECT COUNT(*) AS val FROM cars WHERE cylinders = 8,106,106,True
+What is the average weight of USA cars rounded to 1 decimal place?,"SELECT ROUND(AVG(weight), 1) AS val FROM cars WHERE origin = 'usa'",3298.5,3298.5,True
+How many cars were built in model year 80?,SELECT COUNT(*) AS val FROM cars WHERE model_year = 80,42,42,True
