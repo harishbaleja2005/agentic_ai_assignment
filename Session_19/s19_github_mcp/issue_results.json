@@ -1,0 +1,24 @@
+{
+  "preview_sample": {
+    "ok": true,
+    "preview_only": true,
+    "message": "Preview mode (confirm=False). Set confirm=True to post this issue to GitHub.",
+    "target_repo": "your-github-username/mcp_github_sandbox",
+    "draft": {
+      "title": "Add ZeroDivisionError guard in calculator.py",
+      "body": "Update `divide(a, b)` in `calculator.py` to raise a descriptive ValueError when `b == 0`."
+    }
+  },
+  "created_issues": [
+    {
+      "number": 2,
+      "title": "Add ZeroDivisionError guard in calculator.py",
+      "url": "https://github.com/your-github-username/mcp_github_sandbox/issues/2"
+    },
+    {
+      "number": 3,
+      "title": "Strengthen email regex in validator.py",
+      "url": "https://github.com/your-github-username/mcp_github_sandbox/issues/3"
+    }
+  ]
+}
