@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "query": "RBI repo rate",
+  "source": "gnews-offline-fallback",
+  "count": 3,
+  "headlines": [
+    {
+      "title": "RBI Monetary Policy Committee keeps repo rate unchanged at 6.50% to support growth",
+      "source": "Financial Express India",
+      "publishedAt": "2026-12-08T09:30:00Z",
+      "url": "https://example.com/rbi-repo-rate-policy"
+    },
+    {
+      "title": "NBFC borrowing costs stabilize as RBI maintains accommodative liquidity stance",
+      "source": "Mint Banking Desk",
+      "publishedAt": "2026-12-07T14:15:00Z",
+      "url": "https://example.com/nbfc-liquidity-rbi"
+    },
+    {
+      "title": "MSME retail loan demand rises 14% across Gujarat ahead of Q4 fiscal cycle",
+      "source": "Economic Times Gujarat",
+      "publishedAt": "2026-12-06T11:00:00Z",
+      "url": "https://example.com/gujarat-msme-credit"
+    }
+  ]
+}
