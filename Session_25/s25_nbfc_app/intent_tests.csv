@@ -1,0 +1,13 @@
+message,expected_intent,predicted_intent,correct
+Show me the loan application details for A0042,loan_lookup,loan_lookup,1
+What is the status of applicant A0105?,loan_lookup,loan_lookup,1
+Calculate the monthly EMI for A0042,emi,emi,1
+What would the EMI be on 300000 at 14 percent for 36 months?,emi,emi,1
+Will it rain in Rajkot today?,weather,weather,1
+Check the weather forecast for Surat before my field visit,weather,weather,1
+Share the latest RBI repo rate news headlines,news,news,1
+Get financial news on MSME credit Gujarat,news,news,1
+"For A0042, give the EMI, tell me if tomorrow is safe to visit, and share RBI repo rate news",multi,multi,1
+Check A0015 loan status and tell me the rain chance in Gandhinagar,multi,multi,1
+Hello! Good morning.,chitchat,chitchat,1
+Thanks a lot for the quick help!,chitchat,chitchat,1
