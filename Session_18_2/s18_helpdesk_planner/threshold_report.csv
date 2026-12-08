@@ -1,0 +1,2 @@
+chosen_threshold,total_questions,in_domain_count,out_of_domain_count,TP_in_domain_answered,TN_out_of_domain_idk,FP_out_of_domain_answered,FN_in_domain_idk,accuracy_pct
+0.05,20,10,10,10,8,2,0,90.0
