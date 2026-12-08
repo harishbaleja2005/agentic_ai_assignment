@@ -1,0 +1,56 @@
+{
+  "list_repo_files": {
+    "ok": true,
+    "repo": "your-github-username/mcp_github_sandbox",
+    "path": "/",
+    "mode": "offline_mock_no_token",
+    "files": [
+      {
+        "name": "README.md",
+        "path": "README.md",
+        "type": "file",
+        "size": 258
+      },
+      {
+        "name": "calculator.py",
+        "path": "calculator.py",
+        "type": "file",
+        "size": 161
+      },
+      {
+        "name": "validator.py",
+        "path": "validator.py",
+        "type": "file",
+        "size": 123
+      },
+      {
+        "name": "config.json",
+        "path": "config.json",
+        "type": "file",
+        "size": 78
+      }
+    ]
+  },
+  "read_repo_file_README": {
+    "ok": true,
+    "repo": "your-github-username/mcp_github_sandbox",
+    "path": "README.md",
+    "mode": "offline_mock_no_token",
+    "content": "# mcp_github_sandbox\n\nA lightweight sandbox repository for testing Model Context Protocol (MCP) GitHub tools.\n\n## Structure\n- `calculator.py`: Basic arithmetic helpers.\n- `validator.py`: Input validation utilities.\n- `config.json`: Default service settings.\n"
+  },
+  "list_open_issues": {
+    "ok": true,
+    "repo": "your-github-username/mcp_github_sandbox",
+    "mode": "offline_mock_no_token",
+    "count": 1,
+    "issues": [
+      {
+        "number": 1,
+        "title": "Initial repository setup",
+        "body": "Set up README and baseline utility scripts for MCP testing.",
+        "state": "open",
+        "html_url": "https://github.com/your-github-username/mcp_github_sandbox/issues/1"
+      }
+    ]
+  }
+}
