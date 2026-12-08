@@ -1,0 +1,367 @@
+[
+  {
+    "call_number": 1,
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "resources/read",
+      "params": {
+        "uri": "boutique://catalog"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "result": {
+        "contents": [
+          {
+            "uri": "boutique://catalog",
+            "mimeType": "application/json",
+            "text": "{\n  \"boutique\": \"Zari & Thread Bespoke Tailors\",\n  \"item_count\": 25,\n  \"catalog\": [\n    {\n      \"item\": \"Kurti\",\n      \"base_price_inr\": 4200,\n      \"gst_pct\": 12,\n      \"stock\": 18\n    },\n    {\n      \"item\": \"Anarkali Suit\",\n      \"base_price_inr\": 4600,\n      \"gst_pct\": 12,\n      \"stock\": 24\n    },\n    {\n      \"item\": \"Saree Blouse\",\n      \"base_price_inr\": 4200,\n      \"gst_pct\": 12,\n      \"stock\": 22\n    },\n    {\n      \"item\": \"Lehenga Skirt\",\n      \"base_price_inr\": 2600,\n      \"gst_pct\": 5,\n      \"stock\": 14\n    },\n    {\n      \"item\": \"Palazzo Pants\",\n      \"base_price_inr\": 2700,\n      \"gst_pct\": 5,\n      \"stock\": 7\n    },\n    {\n      \"item\": \"Salwar Kameez\",\n      \"base_price_inr\": 4300,\n      \"gst_pct\": 12,\n      \"stock\": 6\n    },\n    {\n      \"item\": \"Dupatta Edging\",\n      \"base_price_inr\": 2500,\n      \"gst_pct\": 5,\n      \"stock\": 5\n    },\n    {\n      \"item\": \"Patiala Salwar\",\n      \"base_price_inr\": 2700,\n      \"gst_pct\": 12,\n      \"stock\": 9\n    },\n    {\n      \"item\": \"Churidar\",\n      \"base_price_inr\": 500,\n      \"gst_pct\": 12,\n      \"stock\": 24\n    },\n    {\n      \"item\": \"Sharara Set\",\n      \"base_price_inr\": 3600,\n      \"gst_pct\": 12,\n      \"stock\": 15\n    },\n    {\n      \"item\": \"Nehru Jacket\",\n      \"base_price_inr\": 2800,\n      \"gst_pct\": 5,\n      \"stock\": 13\n    },\n    {\n      \"item\": \"Men Kurta\",\n      \"base_price_inr\": 3100,\n      \"gst_pct\": 12,\n      \"stock\": 19\n    },\n    {\n      \"item\": \"Bandhgala Coat\",\n      \"base_price_inr\": 1800,\n      \"gst_pct\": 12,\n      \"stock\": 18\n    },\n    {\n      \"item\": \"Sherwani\",\n      \"base_price_inr\": 5400,\n      \"gst_pct\": 12,\n      \"stock\": 23\n    },\n    {\n      \"item\": \"Pathani Suit\",\n      \"base_price_inr\": 6000,\n      \"gst_pct\": 5,\n      \"stock\": 8\n    },\n    {\n      \"item\": \"Cotton Shirt\",\n      \"base_price_inr\": 5400,\n      \"gst_pct\": 5,\n      \"stock\": 24\n    },\n    {\n      \"item\": \"Formal Trousers\",\n      \"base_price_inr\": 1200,\n      \"gst_pct\": 5,\n      \"stock\": 21\n    },\n    {\n      \"item\": \"Waistcoat\",\n      \"base_price_inr\": 700,\n      \"gst_pct\": 5,\n      \"stock\": 17\n    },\n    {\n      \"item\": \"Silk Stole\",\n      \"base_price_inr\": 5300,\n      \"gst_pct\": 12,\n      \"stock\": 12\n    },\n    {\n      \"item\": \"Kaftan Dress\",\n      \"base_price_inr\": 2900,\n      \"gst_pct\": 5,\n      \"stock\": 5\n    },\n    {\n      \"item\": \"Maxi Gown\",\n      \"base_price_inr\": 2300,\n      \"gst_pct\": 12,\n      \"stock\": 18\n    },\n    {\n      \"item\": \"Peplum Top\",\n      \"base_price_inr\": 6300,\n      \"gst_pct\": 5,\n      \"stock\": 15\n    },\n    {\n      \"item\": \"Crop Jacket\",\n      \"base_price_inr\": 6400,\n      \"gst_pct\": 12,\n      \"stock\": 18\n    },\n    {\n      \"item\": \"Dhoti Pants\",\n      \"base_price_inr\": 3800,\n      \"gst_pct\": 12,\n      \"stock\": 20\n    },\n    {\n      \"item\": \"Bridal Dupatta\",\n      \"base_price_inr\": 3900,\n      \"gst_pct\": 12,\n      \"stock\": 11\n    }\n  ]\n}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "call_number": 2,
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "tools/call",
+      "params": {
+        "name": "price_with_gst",
+        "arguments": {
+          "item": "Kurti",
+          "qty": 2
+        }
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\": true, \"boutique\": \"Zari & Thread Bespoke Tailors\", \"item\": \"Kurti\", \"qty\": 2, \"unit_base_price_inr\": 4200.0, \"gst_pct\": 12, \"subtotal_inr\": 8400.0, \"gst_amount_inr\": 1008.0, \"total_with_gst_inr\": 9408.0, \"available_stock\": 18}"
+          }
+        ],
+        "structuredContent": {
+          "ok": true,
+          "boutique": "Zari & Thread Bespoke Tailors",
+          "item": "Kurti",
+          "qty": 2,
+          "unit_base_price_inr": 4200.0,
+          "gst_pct": 12,
+          "subtotal_inr": 8400.0,
+          "gst_amount_inr": 1008.0,
+          "total_with_gst_inr": 9408.0,
+          "available_stock": 18
+        },
+        "isError": false
+      }
+    }
+  },
+  {
+    "call_number": 3,
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "method": "tools/call",
+      "params": {
+        "name": "price_with_gst",
+        "arguments": {
+          "item": "Sherwani",
+          "qty": 1
+        }
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\": true, \"boutique\": \"Zari & Thread Bespoke Tailors\", \"item\": \"Sherwani\", \"qty\": 1, \"unit_base_price_inr\": 5400.0, \"gst_pct\": 12, \"subtotal_inr\": 5400.0, \"gst_amount_inr\": 648.0, \"total_with_gst_inr\": 6048.0, \"available_stock\": 23}"
+          }
+        ],
+        "structuredContent": {
+          "ok": true,
+          "boutique": "Zari & Thread Bespoke Tailors",
+          "item": "Sherwani",
+          "qty": 1,
+          "unit_base_price_inr": 5400.0,
+          "gst_pct": 12,
+          "subtotal_inr": 5400.0,
+          "gst_amount_inr": 648.0,
+          "total_with_gst_inr": 6048.0,
+          "available_stock": 23
+        },
+        "isError": false
+      }
+    }
+  },
+  {
+    "call_number": 4,
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 5,
+      "method": "tools/call",
+      "params": {
+        "name": "place_order",
+        "arguments": {
+          "customer": "Meera",
+          "item": "Kurti",
+          "qty": 2
+        }
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 5,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\": true, \"order\": {\"order_id\": \"ORD-0001\", \"order_date\": \"2026-12-08\", \"customer\": \"Meera\", \"item\": \"Kurti\", \"qty\": 2, \"unit_base_price_inr\": 4200.0, \"gst_pct\": 12, \"total_with_gst_inr\": 9408.0}, \"remaining_stock\": 16}"
+          }
+        ],
+        "structuredContent": {
+          "ok": true,
+          "order": {
+            "order_id": "ORD-0001",
+            "order_date": "2026-12-08",
+            "customer": "Meera",
+            "item": "Kurti",
+            "qty": 2,
+            "unit_base_price_inr": 4200.0,
+            "gst_pct": 12,
+            "total_with_gst_inr": 9408.0
+          },
+          "remaining_stock": 16
+        },
+        "isError": false
+      }
+    }
+  },
+  {
+    "call_number": 5,
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 6,
+      "method": "tools/call",
+      "params": {
+        "name": "place_order",
+        "arguments": {
+          "customer": "Aarav",
+          "item": "Nehru Jacket",
+          "qty": 1
+        }
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 6,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\": true, \"order\": {\"order_id\": \"ORD-0002\", \"order_date\": \"2026-12-08\", \"customer\": \"Aarav\", \"item\": \"Nehru Jacket\", \"qty\": 1, \"unit_base_price_inr\": 2800.0, \"gst_pct\": 5, \"total_with_gst_inr\": 2940.0}, \"remaining_stock\": 12}"
+          }
+        ],
+        "structuredContent": {
+          "ok": true,
+          "order": {
+            "order_id": "ORD-0002",
+            "order_date": "2026-12-08",
+            "customer": "Aarav",
+            "item": "Nehru Jacket",
+            "qty": 1,
+            "unit_base_price_inr": 2800.0,
+            "gst_pct": 5,
+            "total_with_gst_inr": 2940.0
+          },
+          "remaining_stock": 12
+        },
+        "isError": false
+      }
+    }
+  },
+  {
+    "call_number": 6,
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 7,
+      "method": "tools/call",
+      "params": {
+        "name": "place_order",
+        "arguments": {
+          "customer": "Priya",
+          "item": "Saree Blouse",
+          "qty": 3
+        }
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 7,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\": true, \"order\": {\"order_id\": \"ORD-0003\", \"order_date\": \"2026-12-08\", \"customer\": \"Priya\", \"item\": \"Saree Blouse\", \"qty\": 3, \"unit_base_price_inr\": 4200.0, \"gst_pct\": 12, \"total_with_gst_inr\": 14112.0}, \"remaining_stock\": 19}"
+          }
+        ],
+        "structuredContent": {
+          "ok": true,
+          "order": {
+            "order_id": "ORD-0003",
+            "order_date": "2026-12-08",
+            "customer": "Priya",
+            "item": "Saree Blouse",
+            "qty": 3,
+            "unit_base_price_inr": 4200.0,
+            "gst_pct": 12,
+            "total_with_gst_inr": 14112.0
+          },
+          "remaining_stock": 19
+        },
+        "isError": false
+      }
+    }
+  },
+  {
+    "call_number": 7,
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 8,
+      "method": "tools/call",
+      "params": {
+        "name": "price_with_gst",
+        "arguments": {
+          "item": "Diamond Crown",
+          "qty": 1
+        }
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 8,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\": false, \"error\": \"Unknown item: 'Diamond Crown'.\"}"
+          }
+        ],
+        "structuredContent": {
+          "ok": false,
+          "error": "Unknown item: 'Diamond Crown'."
+        },
+        "isError": true
+      }
+    }
+  },
+  {
+    "call_number": 8,
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 9,
+      "method": "tools/call",
+      "params": {
+        "name": "place_order",
+        "arguments": {
+          "customer": "Rohan",
+          "item": "Cotton Shirt",
+          "qty": 0
+        }
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 9,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\": false, \"error\": \"Quantity must be greater than 0, got 0.\"}"
+          }
+        ],
+        "structuredContent": {
+          "ok": false,
+          "error": "Quantity must be greater than 0, got 0."
+        },
+        "isError": true
+      }
+    }
+  },
+  {
+    "call_number": 9,
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 10,
+      "method": "tools/call",
+      "params": {
+        "name": "place_order",
+        "arguments": {
+          "customer": "Kavya",
+          "item": "Lehenga Skirt",
+          "qty": 999
+        }
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 10,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\": false, \"error\": \"Insufficient stock for 'Lehenga Skirt': requested 999, available 14.\"}"
+          }
+        ],
+        "structuredContent": {
+          "ok": false,
+          "error": "Insufficient stock for 'Lehenga Skirt': requested 999, available 14."
+        },
+        "isError": true
+      }
+    }
+  },
+  {
+    "call_number": 10,
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 11,
+      "method": "tools/call",
+      "params": {
+        "name": "daily_summary",
+        "arguments": {
+          "order_date": "2026-12-08"
+        }
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 11,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\": true, \"order_date\": \"2026-12-08\", \"orders\": 3, \"units\": 6, \"revenue_with_gst_inr\": 26460.0}"
+          }
+        ],
+        "structuredContent": {
+          "ok": true,
+          "order_date": "2026-12-08",
+          "orders": 3,
+          "units": 6,
+          "revenue_with_gst_inr": 26460.0
+        },
+        "isError": false
+      }
+    }
+  }
+]
