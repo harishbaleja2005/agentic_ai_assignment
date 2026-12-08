@@ -1,0 +1,13 @@
+# Secrets & environment variables
+.env
+.env.*
+*.token
+*.key
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
