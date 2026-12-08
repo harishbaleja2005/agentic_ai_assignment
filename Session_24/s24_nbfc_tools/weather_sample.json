@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "city": "Rajkot",
+  "latitude": 22.3039,
+  "longitude": 70.8022,
+  "timezone": "Asia/Kolkata",
+  "source": "open-meteo-live",
+  "next_6h_times": [
+    "2026-12-08T20:00",
+    "2026-12-08T21:00",
+    "2026-12-08T22:00",
+    "2026-12-08T23:00",
+    "2026-12-09T00:00",
+    "2026-12-09T01:00"
+  ],
+  "next_6h_rain_chance_pct": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "max_rain_chance_pct": 0,
+  "safe_for_field_visit": true
+}
