@@ -1,0 +1,4 @@
+order_id,order_date,customer,item,qty,unit_base_price_inr,gst_pct,total_with_gst_inr
+ORD-0001,2026-12-08,Meera,Kurti,2,4200.0,12,9408.0
+ORD-0002,2026-12-08,Aarav,Nehru Jacket,1,2800.0,5,2940.0
+ORD-0003,2026-12-08,Priya,Saree Blouse,3,4200.0,12,14112.0
