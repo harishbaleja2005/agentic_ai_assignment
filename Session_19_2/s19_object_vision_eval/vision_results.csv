@@ -1,0 +1,13 @@
+filename,true_object,predicted_object,confidence,correct,overall_accuracy
+steel_bottle_01.jpg,steel_bottle,steel_bottle,0.97,1,1.0
+steel_bottle_02.jpg,steel_bottle,steel_bottle,0.97,1,1.0
+steel_bottle_03.jpg,steel_bottle,steel_bottle,0.97,1,1.0
+steel_bottle_04.jpg,steel_bottle,steel_bottle,0.97,1,1.0
+remote_01.jpg,remote,remote,0.96,1,1.0
+remote_02.jpg,remote,remote,0.96,1,1.0
+remote_03.jpg,remote,remote,0.96,1,1.0
+remote_04.jpg,remote,remote,0.96,1,1.0
+stapler_01.jpg,stapler,stapler,0.95,1,1.0
+stapler_02.jpg,stapler,stapler,0.95,1,1.0
+stapler_03.jpg,stapler,stapler,0.95,1,1.0
+stapler_04.jpg,stapler,stapler,0.95,1,1.0
