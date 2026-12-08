@@ -1,0 +1,105 @@
+Loaded seaborn `mpg` into '/home/bard/s19_cars_db_mcp/cars.db' (table `cars`, 398 rows).
+====================================================================
+1. describe_table():
+{
+  "ok": true,
+  "table": "cars",
+  "row_count": 398,
+  "columns": [
+    {
+      "name": "mpg",
+      "type": "REAL",
+      "notnull": false
+    },
+    {
+      "name": "cylinders",
+      "type": "INTEGER",
+      "notnull": false
+    },
+    {
+      "name": "displacement",
+      "type": "REAL",
+      "notnull": false
+    },
+    {
+      "name": "horsepower",
+      "type": "REAL",
+      "notnull": false
+    },
+    {
+      "name": "weight",
+      "type": "INTEGER",
+      "notnull": false
+    },
+    {
+      "name": "acceleration",
+      "type": "REAL",
+      "notnull": false
+    },
+    {
+      "name": "model_year",
+      "type": "INTEGER",
+      "notnull": false
+    },
+    {
+      "name": "origin",
+      "type": "TEXT",
+      "notnull": false
+    },
+    {
+      "name": "name",
+      "type": "TEXT",
+      "notnull": false
+    }
+  ]
+}
+
+2. cars_by_origin(origin='japan', min_mpg=35.0):
+Matching count: 7 | Top 5 cars:
+[
+  {
+    "name": "honda sedan 297",
+    "origin": "japan",
+    "mpg": 37.2,
+    "cylinders": 4,
+    "horsepower": 72.0,
+    "weight": 2504,
+    "model_year": 80
+  },
+  {
+    "name": "subaru sedan 194",
+    "origin": "japan",
+    "mpg": 36.9,
+    "cylinders": 4,
+    "horsepower": 69.3,
+    "weight": 2246,
+    "model_year": 80
+  },
+  {
+    "name": "datsun gl 382",
+    "origin": "japan",
+    "mpg": 36.0,
+    "cylinders": 4,
+    "horsepower": 57.5,
+    "weight": 2410,
+    "model_year": 75
+  },
+  {
+    "name": "datsun gl 197",
+    "origin": "japan",
+    "mpg": 35.6,
+    "cylinders": 4,
+    "horsepower": 53.3,
+    "weight": 2567,
+    "model_year": 82
+  },
+  {
+    "name": "datsun sedan 221",
+    "origin": "japan",
+    "mpg": 35.4,
+    "cylinders": 4,
+    "horsepower": 74.8,
+    "weight": 2581,
+    "model_year": 78
+  }
+]
